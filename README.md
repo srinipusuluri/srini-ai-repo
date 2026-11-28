@@ -2,9 +2,9 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **175** public repositories
-- **117** with a live GitHub Pages site
-- Last updated: 2026-11-23
+- **192** public repositories
+- **133** with a live GitHub Pages site
+- Last updated: 2026-11-28
 
 ## Contents
 
@@ -13,10 +13,27 @@ An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce
 
 ## Recent repositories (last 3 months)
 
-Created since 2026-08-10, newest first.
+Created since 2026-08-28, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-11-28 | [AIWorld](https://github.com/srinipusuluri/AIWorld) | [Live page](https://srinipusuluri.github.io/AIWorld/) | AI Virtual University: Learning Portal: A single-page learning portal for AI, LLMs, agents, robotics, quantum computing and responsible AI, all in one self-contained HTML file. |
+| 2026-11-28 | [8-MLAlgorithms2027](https://github.com/srinipusuluri/8-MLAlgorithms2027) | [Live page](https://srinipusuluri.github.io/8-MLAlgorithms2027/) | 8 ML Algorithms 2027: A learning site on eight core machine learning algorithms. |
+| 2026-11-28 | [python2027](https://github.com/srinipusuluri/python2027) | [Live page](https://srinipusuluri.github.io/python2027/) | Python 2027: A new Python learning site, the first topic of the AI Field Guide 2027. |
+| 2026-11-28 | [ai-field-guide-2027](https://github.com/srinipusuluri/ai-field-guide-2027) | [Live page](https://srinipusuluri.github.io/ai-field-guide-2027/) | AI Field Guide 2027: Hub for a topic-by-topic field guide to Python, AI/ML, LLMs, RAG, LangChain, MCP and LLM gateways, from first principles to production. |
+| 2026-11-28 | [aiml2027](https://github.com/srinipusuluri/aiml2027) | [Live page](https://srinipusuluri.github.io/aiml2027/) | AI & ML 2027: The AI and machine learning topic of the AI Field Guide 2027. |
+| 2026-11-28 | [llmgateway2027](https://github.com/srinipusuluri/llmgateway2027) | [Live page](https://srinipusuluri.github.io/llmgateway2027/) | LLM Gateways 2027: The LLM gateway topic of the AI Field Guide 2027. |
+| 2026-11-28 | [rag2027](https://github.com/srinipusuluri/rag2027) | [Live page](https://srinipusuluri.github.io/rag2027/) | RAG 2027: Everything about retrieval-augmented generation, a topic of the AI Field Guide 2027. |
+| 2026-11-28 | [mcp2027](https://github.com/srinipusuluri/mcp2027) | [Live page](https://srinipusuluri.github.io/mcp2027/) | MCP 2027: Everything about the Model Context Protocol, a topic of the AI Field Guide 2027. |
+| 2026-11-28 | [langchain2027](https://github.com/srinipusuluri/langchain2027) | [Live page](https://srinipusuluri.github.io/langchain2027/) | LangChain & LangGraph 2027: The LangChain and LangGraph topic of the AI Field Guide 2027. |
+| 2026-11-28 | [llm2027](https://github.com/srinipusuluri/llm2027) | [Live page](https://srinipusuluri.github.io/llm2027/) | LLMs 2027: Everything about large language models, a topic of the AI Field Guide 2027. |
+| 2026-11-26 | [agents_simplified](https://github.com/srinipusuluri/agents_simplified) | [Live page](https://srinipusuluri.github.io/agents_simplified/) | Agents Simplified: How to build different AI agents at a production-ready level, in a simplified way. Ten picture-packed PDF guides for builders, architects and business leaders. |
+| 2026-11-26 | [VoiceCanvas](https://github.com/srinipusuluri/VoiceCanvas) | — | VoiceCanvas: Turn a set of images (for example lesson slides) into a narrated MP4 video, in your own cloned voice or your recorded voice. |
+| 2026-11-25 | [Voice_Clone](https://github.com/srinipusuluri/Voice_Clone) | — | Voice Clone: Clone your voice from about 30 seconds of audio, then turn an image and a script into a narrated MP4. |
+| 2026-11-24 | [sfdc_agentforce_sitehelper](https://github.com/srinipusuluri/sfdc_agentforce_sitehelper) | [Live page](https://srinipusuluri.github.io/sfdc_agentforce_sitehelper/) | Agentforce Site Helper: An end-to-end Salesforce Agentforce build, with agents for self-service and human handoff and the Slack alerts around them. |
+| 2026-11-24 | [fde_class_nov24](https://github.com/srinipusuluri/fde_class_nov24) | — | FDE class material from November 24. |
+| 2026-11-24 | [claude_enterprise_fde_academy](https://github.com/srinipusuluri/claude_enterprise_fde_academy) | [Live page](https://srinipusuluri.github.io/claude_enterprise_fde_academy/) | Claude Enterprise FDE Academy: Take Claude from prototype to production. A practical academy for Forward Deployed Engineers implementing Claude. |
+| 2026-11-23 | [ai_product_owner_portal](https://github.com/srinipusuluri/ai_product_owner_portal) | [Live page](https://srinipusuluri.github.io/ai_product_owner_portal/) | AI Product Owner Portal. |
 | 2026-11-23 | [aws-deploy-methods-code](https://github.com/srinipusuluri/aws-deploy-methods-code) | [Live page](https://srinipusuluri.github.io/aws-deploy-methods-code/) | AWS Deploy Methods: Claude Chatbot in Seven Levels: Reference implementation of a Claude-powered chatbot on AWS, built up in seven releases from a public Q&A demo to a governed multi-tenant AI gateway, each level with its own source folder and SAM template. |
 | 2026-11-23 | [ai-native-salesforce-sdlc](https://github.com/srinipusuluri/ai-native-salesforce-sdlc) | [Live page](https://srinipusuluri.github.io/ai-native-salesforce-sdlc/) | AI-Native Salesforce SDLC: Interactive single-page explainer on how GenAI, Claude, Claude Code and Claude Cowork fit across the Salesforce SDLC and Scrum. |
 | 2026-11-21 | [ai_books](https://github.com/srinipusuluri/ai_books) | [Live page](https://srinipusuluri.github.io/ai_books/) | AI Simplified: A series of AI books for high schoolers. Start your AI journey with no fear and no jargon. |
@@ -31,16 +48,11 @@ Created since 2026-08-10, newest first.
 | 2026-11-05 | [ai2026nov-portal](https://github.com/srinipusuluri/ai2026nov-portal) | [Live page](https://srinipusuluri.github.io/ai2026nov-portal/) | AI Mastery — End-to-End Learning Portal: End-to-end AI Master Learning Portal: in-depth lessons on AI, ML, deep learning, LLMs, RAG, agents, MCP, governance, evaluation and MLOps. |
 | 2026-10-15 | [100agents](https://github.com/srinipusuluri/100agents) | [Live page](https://srinipusuluri.github.io/100agents/) | 100 AI Agents |
 | 2026-10-10 | [quantum-basics](https://github.com/srinipusuluri/quantum-basics) | [Live page](https://srinipusuluri.github.io/quantum-basics/) | Quantum ML Lab \| Explore • Build • Collaborate - Quantum Machine LearningExplore. Build. Benchmark. |
-| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | — | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
+| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | [Live page](https://srinipusuluri.github.io/ai-everything-book/) | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
 | 2026-09-04 | [ai-advanced-blueprints](https://github.com/srinipusuluri/ai-advanced-blueprints) | [Live page](https://srinipusuluri.github.io/ai-advanced-blueprints/) | Thirteen AI Blueprints: A sheet set of thirteen enterprise AI project concepts — RAG, MCP, agents, evaluation, observability and security — presented as one tabbed HTML page with 27 Mermaid diagrams. |
 | 2026-09-04 | [arxiv-search-2026](https://github.com/srinipusuluri/arxiv-search-2026) | — | ArXiv Semantic Research Radar: A single-file research dashboard for scanning arXiv by topic. |
 | 2026-08-29 | [ClaudeLearningHub](https://github.com/srinipusuluri/ClaudeLearningHub) | [Live page](https://srinipusuluri.github.io/ClaudeLearningHub/) | Claude Learning Hub — Master the Claude API - Learn Claude by Anthropicfrom zero to advanced |
 | 2026-08-29 | [enterprise_ai_architect](https://github.com/srinipusuluri/enterprise_ai_architect) | [Live page](https://srinipusuluri.github.io/enterprise_ai_architect/) | 12-week execution plan to become an Enterprise AI & Agentic Systems Architect: Claude, MCP, multi-agent orchestration, RAG/GraphRAG, cloud, security and evals. |
-| 2026-08-27 | [claudeprofile](https://github.com/srinipusuluri/claudeprofile) | [Live page](https://srinipusuluri.github.io/claudeprofile/) | Claude Architect — Interview Portfolio: Interview portfolio for the Claude Certified Architect track: system maps, production challenges, complex use cases, a 100-question drill bank, and a one-page résumé. |
-| 2026-08-24 | [aistation](https://github.com/srinipusuluri/aistation) | [Live page](https://srinipusuluri.github.io/aistation/) | Enterprise AI Transformation Factory — strategy, agents, accelerators, AI talent and managed AI operations. |
-| 2026-08-24 | [aistationnew](https://github.com/srinipusuluri/aistationnew) | [Live page](https://srinipusuluri.github.io/aistationnew/) | Enterprise AI Transformation Factory — strategy, agents, accelerators, AI talent and managed AI operations. |
-| 2026-08-15 | [Salesforce-_Custom_Apex-_MCP_Claude](https://github.com/srinipusuluri/Salesforce-_Custom_Apex-_MCP_Claude) | [Live page](https://srinipusuluri.github.io/Salesforce-_Custom_Apex-_MCP_Claude/) | Salesforce Apex + MCP + Claude — End-to-End Guide - Salesforce Custom Apex + MCP + Claude |
-| 2026-08-14 | [AWS-Agent-Deploy-Methods](https://github.com/srinipusuluri/AWS-Agent-Deploy-Methods) | [Live page](https://srinipusuluri.github.io/AWS-Agent-Deploy-Methods/) | AWS AI Agent Deployment Atlas — QR Edition - Ship your AI agent on AWS.Twelve ways, one map, real code. |
 
 ## All repositories
 
@@ -48,6 +60,23 @@ Newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-11-28 | [AIWorld](https://github.com/srinipusuluri/AIWorld) | [Live page](https://srinipusuluri.github.io/AIWorld/) | AI Virtual University: Learning Portal: A single-page learning portal for AI, LLMs, agents, robotics, quantum computing and responsible AI, all in one self-contained HTML file. |
+| 2026-11-28 | [8-MLAlgorithms2027](https://github.com/srinipusuluri/8-MLAlgorithms2027) | [Live page](https://srinipusuluri.github.io/8-MLAlgorithms2027/) | 8 ML Algorithms 2027: A learning site on eight core machine learning algorithms. |
+| 2026-11-28 | [python2027](https://github.com/srinipusuluri/python2027) | [Live page](https://srinipusuluri.github.io/python2027/) | Python 2027: A new Python learning site, the first topic of the AI Field Guide 2027. |
+| 2026-11-28 | [ai-field-guide-2027](https://github.com/srinipusuluri/ai-field-guide-2027) | [Live page](https://srinipusuluri.github.io/ai-field-guide-2027/) | AI Field Guide 2027: Hub for a topic-by-topic field guide to Python, AI/ML, LLMs, RAG, LangChain, MCP and LLM gateways, from first principles to production. |
+| 2026-11-28 | [aiml2027](https://github.com/srinipusuluri/aiml2027) | [Live page](https://srinipusuluri.github.io/aiml2027/) | AI & ML 2027: The AI and machine learning topic of the AI Field Guide 2027. |
+| 2026-11-28 | [llmgateway2027](https://github.com/srinipusuluri/llmgateway2027) | [Live page](https://srinipusuluri.github.io/llmgateway2027/) | LLM Gateways 2027: The LLM gateway topic of the AI Field Guide 2027. |
+| 2026-11-28 | [rag2027](https://github.com/srinipusuluri/rag2027) | [Live page](https://srinipusuluri.github.io/rag2027/) | RAG 2027: Everything about retrieval-augmented generation, a topic of the AI Field Guide 2027. |
+| 2026-11-28 | [mcp2027](https://github.com/srinipusuluri/mcp2027) | [Live page](https://srinipusuluri.github.io/mcp2027/) | MCP 2027: Everything about the Model Context Protocol, a topic of the AI Field Guide 2027. |
+| 2026-11-28 | [langchain2027](https://github.com/srinipusuluri/langchain2027) | [Live page](https://srinipusuluri.github.io/langchain2027/) | LangChain & LangGraph 2027: The LangChain and LangGraph topic of the AI Field Guide 2027. |
+| 2026-11-28 | [llm2027](https://github.com/srinipusuluri/llm2027) | [Live page](https://srinipusuluri.github.io/llm2027/) | LLMs 2027: Everything about large language models, a topic of the AI Field Guide 2027. |
+| 2026-11-26 | [agents_simplified](https://github.com/srinipusuluri/agents_simplified) | [Live page](https://srinipusuluri.github.io/agents_simplified/) | Agents Simplified: How to build different AI agents at a production-ready level, in a simplified way. Ten picture-packed PDF guides for builders, architects and business leaders. |
+| 2026-11-26 | [VoiceCanvas](https://github.com/srinipusuluri/VoiceCanvas) | — | VoiceCanvas: Turn a set of images (for example lesson slides) into a narrated MP4 video, in your own cloned voice or your recorded voice. |
+| 2026-11-25 | [Voice_Clone](https://github.com/srinipusuluri/Voice_Clone) | — | Voice Clone: Clone your voice from about 30 seconds of audio, then turn an image and a script into a narrated MP4. |
+| 2026-11-24 | [sfdc_agentforce_sitehelper](https://github.com/srinipusuluri/sfdc_agentforce_sitehelper) | [Live page](https://srinipusuluri.github.io/sfdc_agentforce_sitehelper/) | Agentforce Site Helper: An end-to-end Salesforce Agentforce build, with agents for self-service and human handoff and the Slack alerts around them. |
+| 2026-11-24 | [fde_class_nov24](https://github.com/srinipusuluri/fde_class_nov24) | — | FDE class material from November 24. |
+| 2026-11-24 | [claude_enterprise_fde_academy](https://github.com/srinipusuluri/claude_enterprise_fde_academy) | [Live page](https://srinipusuluri.github.io/claude_enterprise_fde_academy/) | Claude Enterprise FDE Academy: Take Claude from prototype to production. A practical academy for Forward Deployed Engineers implementing Claude. |
+| 2026-11-23 | [ai_product_owner_portal](https://github.com/srinipusuluri/ai_product_owner_portal) | [Live page](https://srinipusuluri.github.io/ai_product_owner_portal/) | AI Product Owner Portal. |
 | 2026-11-23 | [aws-deploy-methods-code](https://github.com/srinipusuluri/aws-deploy-methods-code) | [Live page](https://srinipusuluri.github.io/aws-deploy-methods-code/) | AWS Deploy Methods: Claude Chatbot in Seven Levels: Reference implementation of a Claude-powered chatbot on AWS, built up in seven releases from a public Q&A demo to a governed multi-tenant AI gateway, each level with its own source folder and SAM template. |
 | 2026-11-23 | [ai-native-salesforce-sdlc](https://github.com/srinipusuluri/ai-native-salesforce-sdlc) | [Live page](https://srinipusuluri.github.io/ai-native-salesforce-sdlc/) | AI-Native Salesforce SDLC: Interactive single-page explainer on how GenAI, Claude, Claude Code and Claude Cowork fit across the Salesforce SDLC and Scrum. |
 | 2026-11-21 | [ai_books](https://github.com/srinipusuluri/ai_books) | [Live page](https://srinipusuluri.github.io/ai_books/) | AI Simplified: A series of AI books for high schoolers. Start your AI journey with no fear and no jargon. |
@@ -56,13 +85,13 @@ Newest first.
 | 2026-11-13 | [quantum-2027](https://github.com/srinipusuluri/quantum-2027) | [Live page](https://srinipusuluri.github.io/quantum-2027/) | Quantum end to end. |
 | 2026-11-12 | [ai-systems-design-portal](https://github.com/srinipusuluri/ai-systems-design-portal) | — | AI Systems Design Portal: A single-page learning portal on production AI systems design: rate limiting, streaming, idempotency, LLM serving, batching, caching, reliability, security, load balancing, observability and cost optimization. |
 | 2026-11-11 | [mcp-gateway](https://github.com/srinipusuluri/mcp-gateway) | — | MCP Gateway: Salesforce Code Mode for Claude: Claude writes one TypeScript program instead of making dozens of tool calls, and it runs in an isolated sandbox with no network and no secrets. |
-| 2026-11-10 | [claude_architect_100_qa](https://github.com/srinipusuluri/claude_architect_100_qa) | — | claude_architect_100_qa |
+| 2026-11-10 | [claude_architect_100_qa](https://github.com/srinipusuluri/claude_architect_100_qa) | [Live page](https://srinipusuluri.github.io/claude_architect_100_qa/) | claude_architect_100_qa |
 | 2026-11-09 | [principal_ai_interview_toolkit](https://github.com/srinipusuluri/principal_ai_interview_toolkit) | [Live page](https://srinipusuluri.github.io/principal_ai_interview_toolkit/) | Principal AI Engineer & Architect Interview Toolkit: A single-page, practice-first study guide: 8 domains, 80 interview questions with model answers and common pitfalls, a whiteboard drill per domain, and 66 link-checked learning resources. |
 | 2026-11-08 | [rag-white-paper](https://github.com/srinipusuluri/rag-white-paper) | — | RAG White Paper & RAG Lab: Companion repository for the technical paper "Retrieval-Augmented Generation: A Survey of Techniques and a Practical Guide to Hyperparameter Tuning", plus RAG Lab, the framework used to run the comparisons. |
 | 2026-11-05 | [ai2026nov-portal](https://github.com/srinipusuluri/ai2026nov-portal) | [Live page](https://srinipusuluri.github.io/ai2026nov-portal/) | AI Mastery — End-to-End Learning Portal: End-to-end AI Master Learning Portal: in-depth lessons on AI, ML, deep learning, LLMs, RAG, agents, MCP, governance, evaluation and MLOps. |
 | 2026-10-15 | [100agents](https://github.com/srinipusuluri/100agents) | [Live page](https://srinipusuluri.github.io/100agents/) | 100 AI Agents |
 | 2026-10-10 | [quantum-basics](https://github.com/srinipusuluri/quantum-basics) | [Live page](https://srinipusuluri.github.io/quantum-basics/) | Quantum ML Lab \| Explore • Build • Collaborate - Quantum Machine LearningExplore. Build. Benchmark. |
-| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | — | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
+| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | [Live page](https://srinipusuluri.github.io/ai-everything-book/) | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
 | 2026-09-04 | [ai-advanced-blueprints](https://github.com/srinipusuluri/ai-advanced-blueprints) | [Live page](https://srinipusuluri.github.io/ai-advanced-blueprints/) | Thirteen AI Blueprints: A sheet set of thirteen enterprise AI project concepts — RAG, MCP, agents, evaluation, observability and security — presented as one tabbed HTML page with 27 Mermaid diagrams. |
 | 2026-09-04 | [arxiv-search-2026](https://github.com/srinipusuluri/arxiv-search-2026) | — | ArXiv Semantic Research Radar: A single-file research dashboard for scanning arXiv by topic. |
 | 2026-08-29 | [ClaudeLearningHub](https://github.com/srinipusuluri/ClaudeLearningHub) | [Live page](https://srinipusuluri.github.io/ClaudeLearningHub/) | Claude Learning Hub — Master the Claude API - Learn Claude by Anthropicfrom zero to advanced |
