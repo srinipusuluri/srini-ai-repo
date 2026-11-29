@@ -2,9 +2,9 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **192** public repositories
-- **133** with a live GitHub Pages site
-- Last updated: 2026-11-28
+- **195** public repositories
+- **135** with a live GitHub Pages site
+- Last updated: 2026-11-29
 
 ## Contents
 
@@ -17,6 +17,9 @@ Created since 2026-08-28, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-11-29 | [ai_engineer_interview_master_series](https://github.com/srinipusuluri/ai_engineer_interview_master_series) | — | AI Engineer Interview Master Series: Your one-stop hub for AI interview preparation: architecture, system design and principal-level toolkits. |
+| 2026-11-29 | [OpenMed2027](https://github.com/srinipusuluri/OpenMed2027) | [Live page](https://srinipusuluri.github.io/OpenMed2027/) | OpenMed Academy: An interactive, self-directed medical learning map with open educational resources, MBBS curriculum orientation, and PG NEET and USMLE study hubs. |
+| 2026-11-29 | [typescript2027](https://github.com/srinipusuluri/typescript2027) | [Live page](https://srinipusuluri.github.io/typescript2027/) | TypeScript 2027: A friendly single-page TypeScript course with 11 modules, 53 lessons and 36 quiz questions, every example type-checked and run. |
 | 2026-11-28 | [AIWorld](https://github.com/srinipusuluri/AIWorld) | [Live page](https://srinipusuluri.github.io/AIWorld/) | AI Virtual University: Learning Portal: A single-page learning portal for AI, LLMs, agents, robotics, quantum computing and responsible AI, all in one self-contained HTML file. |
 | 2026-11-28 | [8-MLAlgorithms2027](https://github.com/srinipusuluri/8-MLAlgorithms2027) | [Live page](https://srinipusuluri.github.io/8-MLAlgorithms2027/) | 8 ML Algorithms 2027: A learning site on eight core machine learning algorithms. |
 | 2026-11-28 | [python2027](https://github.com/srinipusuluri/python2027) | [Live page](https://srinipusuluri.github.io/python2027/) | Python 2027: A new Python learning site, the first topic of the AI Field Guide 2027. |
@@ -60,6 +63,9 @@ Newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-11-29 | [ai_engineer_interview_master_series](https://github.com/srinipusuluri/ai_engineer_interview_master_series) | — | AI Engineer Interview Master Series: Your one-stop hub for AI interview preparation: architecture, system design and principal-level toolkits. |
+| 2026-11-29 | [OpenMed2027](https://github.com/srinipusuluri/OpenMed2027) | [Live page](https://srinipusuluri.github.io/OpenMed2027/) | OpenMed Academy: An interactive, self-directed medical learning map with open educational resources, MBBS curriculum orientation, and PG NEET and USMLE study hubs. |
+| 2026-11-29 | [typescript2027](https://github.com/srinipusuluri/typescript2027) | [Live page](https://srinipusuluri.github.io/typescript2027/) | TypeScript 2027: A friendly single-page TypeScript course with 11 modules, 53 lessons and 36 quiz questions, every example type-checked and run. |
 | 2026-11-28 | [AIWorld](https://github.com/srinipusuluri/AIWorld) | [Live page](https://srinipusuluri.github.io/AIWorld/) | AI Virtual University: Learning Portal: A single-page learning portal for AI, LLMs, agents, robotics, quantum computing and responsible AI, all in one self-contained HTML file. |
 | 2026-11-28 | [8-MLAlgorithms2027](https://github.com/srinipusuluri/8-MLAlgorithms2027) | [Live page](https://srinipusuluri.github.io/8-MLAlgorithms2027/) | 8 ML Algorithms 2027: A learning site on eight core machine learning algorithms. |
 | 2026-11-28 | [python2027](https://github.com/srinipusuluri/python2027) | [Live page](https://srinipusuluri.github.io/python2027/) | Python 2027: A new Python learning site, the first topic of the AI Field Guide 2027. |
