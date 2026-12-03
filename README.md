@@ -2,9 +2,9 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **195** public repositories
-- **135** with a live GitHub Pages site
-- Last updated: 2026-11-29
+- **206** public repositories
+- **146** with a live GitHub Pages site
+- Last updated: 2026-12-03
 
 ## Contents
 
@@ -13,11 +13,22 @@ An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce
 
 ## Recent repositories (last 3 months)
 
-Created since 2026-08-28, newest first.
+Created since 2026-09-03, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
-| 2026-11-29 | [ai_engineer_interview_master_series](https://github.com/srinipusuluri/ai_engineer_interview_master_series) | — | AI Engineer Interview Master Series: Your one-stop hub for AI interview preparation: architecture, system design and principal-level toolkits. |
+| 2026-12-03 | [aiworld_projects](https://github.com/srinipusuluri/aiworld_projects) | — | AI World Projects: Hands-on AI projects for students, from the AI Sunday: AI Engineer Projects Challenge. |
+| 2026-12-03 | [ai_atlas_library](https://github.com/srinipusuluri/ai_atlas_library) | [Live page](https://srinipusuluri.github.io/ai_atlas_library/) | AI Atlas Library: A curated digital library of free and open learning resources on ML, deep learning, NLP, LLMs, agentic AI, architecture, security and AWS. |
+| 2026-12-03 | [PyMaster](https://github.com/srinipusuluri/PyMaster) | [Live page](https://srinipusuluri.github.io/PyMaster/) | Python Interview Studio: 360 Python interview questions across nine categories and four difficulty levels, plus a scored mixed quiz. |
+| 2026-12-02 | [Salesforce_Release_Catch_Up](https://github.com/srinipusuluri/Salesforce_Release_Catch_Up) | [Live page](https://srinipusuluri.github.io/Salesforce_Release_Catch_Up/) | Salesforce Release & Certification Maintenance: A catch-up page for Admins and Architects. |
+| 2026-12-02 | [ai_agent_builder_interview_qa](https://github.com/srinipusuluri/ai_agent_builder_interview_qa) | [Live page](https://srinipusuluri.github.io/ai_agent_builder_interview_qa/) | AI Agent Builder Interview Mastery: Interview questions and answers for AI agent builders. |
+| 2026-12-02 | [sfdc](https://github.com/srinipusuluri/sfdc) | [Live page](https://srinipusuluri.github.io/sfdc/) | Srini Pusuluri's verified Salesforce certifications. |
+| 2026-12-01 | [Tslearn](https://github.com/srinipusuluri/Tslearn) | [Live page](https://srinipusuluri.github.io/Tslearn/) | Tslearn: A hands-on, single-page TypeScript learning resource. |
+| 2026-12-01 | [Pylearn](https://github.com/srinipusuluri/Pylearn) | [Live page](https://srinipusuluri.github.io/Pylearn/) | PyLearn: A single-page interactive Python tutorial where you read a short lesson, edit the example code and run it in the browser. |
+| 2026-11-30 | [ai_field_guide_llm_rag_mcp](https://github.com/srinipusuluri/ai_field_guide_llm_rag_mcp) | [Live page](https://srinipusuluri.github.io/ai_field_guide_llm_rag_mcp/) | AI Field Guide: LLM, RAG and MCP. |
+| 2026-11-30 | [srini-ai-architect-portfolio](https://github.com/srinipusuluri/srini-ai-architect-portfolio) | — | Portfolio of Salesforce architecture, Agentic AI, RAG, MCP and hands-on learning projects. |
+| 2026-11-30 | [google_adk_agent_builder](https://github.com/srinipusuluri/google_adk_agent_builder) | [Live page](https://srinipusuluri.github.io/google_adk_agent_builder/) | Google ADK Agent Builder Academy. |
+| 2026-11-29 | [ai_engineer_interview_master_series](https://github.com/srinipusuluri/ai_engineer_interview_master_series) | [Live page](https://srinipusuluri.github.io/ai_engineer_interview_master_series/) | AI Engineer Interview Master Series: Your one-stop hub for AI interview preparation: architecture, system design and principal-level toolkits. |
 | 2026-11-29 | [OpenMed2027](https://github.com/srinipusuluri/OpenMed2027) | [Live page](https://srinipusuluri.github.io/OpenMed2027/) | OpenMed Academy: An interactive, self-directed medical learning map with open educational resources, MBBS curriculum orientation, and PG NEET and USMLE study hubs. |
 | 2026-11-29 | [typescript2027](https://github.com/srinipusuluri/typescript2027) | [Live page](https://srinipusuluri.github.io/typescript2027/) | TypeScript 2027: A friendly single-page TypeScript course with 11 modules, 53 lessons and 36 quiz questions, every example type-checked and run. |
 | 2026-11-28 | [AIWorld](https://github.com/srinipusuluri/AIWorld) | [Live page](https://srinipusuluri.github.io/AIWorld/) | AI Virtual University: Learning Portal: A single-page learning portal for AI, LLMs, agents, robotics, quantum computing and responsible AI, all in one self-contained HTML file. |
@@ -54,8 +65,6 @@ Created since 2026-08-28, newest first.
 | 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | [Live page](https://srinipusuluri.github.io/ai-everything-book/) | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
 | 2026-09-04 | [ai-advanced-blueprints](https://github.com/srinipusuluri/ai-advanced-blueprints) | [Live page](https://srinipusuluri.github.io/ai-advanced-blueprints/) | Thirteen AI Blueprints: A sheet set of thirteen enterprise AI project concepts — RAG, MCP, agents, evaluation, observability and security — presented as one tabbed HTML page with 27 Mermaid diagrams. |
 | 2026-09-04 | [arxiv-search-2026](https://github.com/srinipusuluri/arxiv-search-2026) | — | ArXiv Semantic Research Radar: A single-file research dashboard for scanning arXiv by topic. |
-| 2026-08-29 | [ClaudeLearningHub](https://github.com/srinipusuluri/ClaudeLearningHub) | [Live page](https://srinipusuluri.github.io/ClaudeLearningHub/) | Claude Learning Hub — Master the Claude API - Learn Claude by Anthropicfrom zero to advanced |
-| 2026-08-29 | [enterprise_ai_architect](https://github.com/srinipusuluri/enterprise_ai_architect) | [Live page](https://srinipusuluri.github.io/enterprise_ai_architect/) | 12-week execution plan to become an Enterprise AI & Agentic Systems Architect: Claude, MCP, multi-agent orchestration, RAG/GraphRAG, cloud, security and evals. |
 
 ## All repositories
 
@@ -63,7 +72,18 @@ Newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
-| 2026-11-29 | [ai_engineer_interview_master_series](https://github.com/srinipusuluri/ai_engineer_interview_master_series) | — | AI Engineer Interview Master Series: Your one-stop hub for AI interview preparation: architecture, system design and principal-level toolkits. |
+| 2026-12-03 | [aiworld_projects](https://github.com/srinipusuluri/aiworld_projects) | — | AI World Projects: Hands-on AI projects for students, from the AI Sunday: AI Engineer Projects Challenge. |
+| 2026-12-03 | [ai_atlas_library](https://github.com/srinipusuluri/ai_atlas_library) | [Live page](https://srinipusuluri.github.io/ai_atlas_library/) | AI Atlas Library: A curated digital library of free and open learning resources on ML, deep learning, NLP, LLMs, agentic AI, architecture, security and AWS. |
+| 2026-12-03 | [PyMaster](https://github.com/srinipusuluri/PyMaster) | [Live page](https://srinipusuluri.github.io/PyMaster/) | Python Interview Studio: 360 Python interview questions across nine categories and four difficulty levels, plus a scored mixed quiz. |
+| 2026-12-02 | [Salesforce_Release_Catch_Up](https://github.com/srinipusuluri/Salesforce_Release_Catch_Up) | [Live page](https://srinipusuluri.github.io/Salesforce_Release_Catch_Up/) | Salesforce Release & Certification Maintenance: A catch-up page for Admins and Architects. |
+| 2026-12-02 | [ai_agent_builder_interview_qa](https://github.com/srinipusuluri/ai_agent_builder_interview_qa) | [Live page](https://srinipusuluri.github.io/ai_agent_builder_interview_qa/) | AI Agent Builder Interview Mastery: Interview questions and answers for AI agent builders. |
+| 2026-12-02 | [sfdc](https://github.com/srinipusuluri/sfdc) | [Live page](https://srinipusuluri.github.io/sfdc/) | Srini Pusuluri's verified Salesforce certifications. |
+| 2026-12-01 | [Tslearn](https://github.com/srinipusuluri/Tslearn) | [Live page](https://srinipusuluri.github.io/Tslearn/) | Tslearn: A hands-on, single-page TypeScript learning resource. |
+| 2026-12-01 | [Pylearn](https://github.com/srinipusuluri/Pylearn) | [Live page](https://srinipusuluri.github.io/Pylearn/) | PyLearn: A single-page interactive Python tutorial where you read a short lesson, edit the example code and run it in the browser. |
+| 2026-11-30 | [ai_field_guide_llm_rag_mcp](https://github.com/srinipusuluri/ai_field_guide_llm_rag_mcp) | [Live page](https://srinipusuluri.github.io/ai_field_guide_llm_rag_mcp/) | AI Field Guide: LLM, RAG and MCP. |
+| 2026-11-30 | [srini-ai-architect-portfolio](https://github.com/srinipusuluri/srini-ai-architect-portfolio) | — | Portfolio of Salesforce architecture, Agentic AI, RAG, MCP and hands-on learning projects. |
+| 2026-11-30 | [google_adk_agent_builder](https://github.com/srinipusuluri/google_adk_agent_builder) | [Live page](https://srinipusuluri.github.io/google_adk_agent_builder/) | Google ADK Agent Builder Academy. |
+| 2026-11-29 | [ai_engineer_interview_master_series](https://github.com/srinipusuluri/ai_engineer_interview_master_series) | [Live page](https://srinipusuluri.github.io/ai_engineer_interview_master_series/) | AI Engineer Interview Master Series: Your one-stop hub for AI interview preparation: architecture, system design and principal-level toolkits. |
 | 2026-11-29 | [OpenMed2027](https://github.com/srinipusuluri/OpenMed2027) | [Live page](https://srinipusuluri.github.io/OpenMed2027/) | OpenMed Academy: An interactive, self-directed medical learning map with open educational resources, MBBS curriculum orientation, and PG NEET and USMLE study hubs. |
 | 2026-11-29 | [typescript2027](https://github.com/srinipusuluri/typescript2027) | [Live page](https://srinipusuluri.github.io/typescript2027/) | TypeScript 2027: A friendly single-page TypeScript course with 11 modules, 53 lessons and 36 quiz questions, every example type-checked and run. |
 | 2026-11-28 | [AIWorld](https://github.com/srinipusuluri/AIWorld) | [Live page](https://srinipusuluri.github.io/AIWorld/) | AI Virtual University: Learning Portal: A single-page learning portal for AI, LLMs, agents, robotics, quantum computing and responsible AI, all in one self-contained HTML file. |
@@ -207,7 +227,7 @@ Newest first.
 | 2025-10-26 | [sfdc-adminX](https://github.com/srinipusuluri/sfdc-adminX) | — | sfdc adminX |
 | 2025-10-26 | [sfdcc-adminX](https://github.com/srinipusuluri/sfdcc-adminX) | — | sfdcc adminX |
 | 2025-10-23 | [llm-finetunew-steps](https://github.com/srinipusuluri/llm-finetunew-steps) | — | llm finetunew steps |
-| 2025-10-22 | [ai-research-papers](https://github.com/srinipusuluri/ai-research-papers) | — | AI / ML / LLM / RAG — arXiv Research Assistant: A beautiful, lightweight Streamlit app that lists recent AI/ML/LLM/RAG papers from arXiv, enriches them with Semantic Scholar citation counts, and shows clean summaries (abstract-based by default, optional... |
+| 2025-10-22 | [ai-research-papers](https://github.com/srinipusuluri/ai-research-papers) | [Live page](https://srinipusuluri.github.io/ai-research-papers/) | AI / ML / LLM / RAG — arXiv Research Assistant: A beautiful, lightweight Streamlit app that lists recent AI/ML/LLM/RAG papers from arXiv, enriches them with Semantic Scholar citation counts, and shows clean summaries (abstract-based by default, optional... |
 | 2025-10-21 | [ai_architect_primer](https://github.com/srinipusuluri/ai_architect_primer) | — | AI Architect Primer: Complete AI/ML/LLM Learning Platform: 🚀 Master the complete AI/ML ecosystem from foundational concepts to production deployment |
 | 2025-10-21 | [AI_FOR_ALL_Agentic_AI_Hub](https://github.com/srinipusuluri/AI_FOR_ALL_Agentic_AI_Hub) | [Live page](https://srinipusuluri.github.io/AI_FOR_ALL_Agentic_AI_Hub/) | AI/ML/LLM Comprehensive Framework Guide |
 | 2025-10-21 | [ai-for-rural](https://github.com/srinipusuluri/ai-for-rural) | — | SeedSpark — Rural AI Mentor (Nonprofit) |
