@@ -1,5 +1,7 @@
 # Srini Pusuluri — AI Repositories
 
+**🌐 Live site:** https://srinipusuluri.github.io/srini-ai-repo/
+
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
 - **206** public repositories
@@ -282,3 +284,9 @@ Newest first.
 ---
 
 Profile: [github.com/srinipusuluri](https://github.com/srinipusuluri) · [LinkedIn](https://www.linkedin.com/in/pusulurisrinivasa)
+
+---
+
+## 📬 Connect with me
+
+Suggestions, questions or job opportunities? Reach me on LinkedIn: **[Srinivasa Pusuluri](https://www.linkedin.com/in/pusulurisrinivasa/)**
