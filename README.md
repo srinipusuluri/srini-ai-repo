@@ -4,8 +4,8 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **234** public repositories
-- **182** with a live GitHub Pages site
+- **232** public repositories
+- **180** with a live GitHub Pages site
 - Last updated: 2026-12-11
 
 ## Contents
@@ -35,8 +35,6 @@ Created since 2026-09-11, newest first.
 | 2026-12-08 | [ai-claude-projects-basics](https://github.com/srinipusuluri/ai-claude-projects-basics) | [Live page](https://srinipusuluri.github.io/ai-claude-projects-basics/) | Claude 25 Mini Projects: A student-friendly portal of 25 mini projects that teach how to use Claude across seven Claude experiences, with beginner Python code and step-by-step guides. |
 | 2026-12-07 | [ai_job_match_salary_advisor](https://github.com/srinipusuluri/ai_job_match_salary_advisor) | [Live page](https://srinipusuluri.github.io/ai_job_match_salary_advisor/) | AI Job Match & Salary Advisor: Pick your skills and years of experience to find matching AI, GenAI, Salesforce and agentic AI careers, with estimated USD salaries and LinkedIn searches. |
 | 2026-12-07 | [TypeScript_Notebook](https://github.com/srinipusuluri/TypeScript_Notebook) | — | TypeScript Notebook. |
-| 2026-12-07 | [createmyproject](https://github.com/srinipusuluri/createmyproject) | [Live page](https://srinipusuluri.github.io/createmyproject/) | Starter website placeholder. |
-| 2026-12-07 | [createnyproject2](https://github.com/srinipusuluri/createnyproject2) | [Live page](https://srinipusuluri.github.io/createnyproject2/) | Starter website placeholder. |
 | 2026-12-06 | [aiworld_course_advisor](https://github.com/srinipusuluri/aiworld_course_advisor) | [Live page](https://srinipusuluri.github.io/aiworld_course_advisor/) | AIVU Course Advisor: A RAG and context-graph chatbot for the AI Virtual University portal that asks about a student's background and recommends the next courses. |
 | 2026-12-06 | [llm_playground](https://github.com/srinipusuluri/llm_playground) | [Live page](https://srinipusuluri.github.io/llm_playground/) | LLM Playground (LLM Visualizer): An interactive visualization of a real tiny Transformer: tokens, embeddings, attention, next-word prediction and sampling. |
 | 2026-12-06 | [ml-playground](https://github.com/srinipusuluri/ml-playground) | [Live page](https://srinipusuluri.github.io/ml-playground/) | ML Playground: An interactive, offline, single-page app that teaches machine learning algorithms to high school students. |
@@ -116,8 +114,6 @@ Newest first.
 | 2026-12-08 | [ai-claude-projects-basics](https://github.com/srinipusuluri/ai-claude-projects-basics) | [Live page](https://srinipusuluri.github.io/ai-claude-projects-basics/) | Claude 25 Mini Projects: A student-friendly portal of 25 mini projects that teach how to use Claude across seven Claude experiences, with beginner Python code and step-by-step guides. |
 | 2026-12-07 | [ai_job_match_salary_advisor](https://github.com/srinipusuluri/ai_job_match_salary_advisor) | [Live page](https://srinipusuluri.github.io/ai_job_match_salary_advisor/) | AI Job Match & Salary Advisor: Pick your skills and years of experience to find matching AI, GenAI, Salesforce and agentic AI careers, with estimated USD salaries and LinkedIn searches. |
 | 2026-12-07 | [TypeScript_Notebook](https://github.com/srinipusuluri/TypeScript_Notebook) | — | TypeScript Notebook. |
-| 2026-12-07 | [createmyproject](https://github.com/srinipusuluri/createmyproject) | [Live page](https://srinipusuluri.github.io/createmyproject/) | Starter website placeholder. |
-| 2026-12-07 | [createnyproject2](https://github.com/srinipusuluri/createnyproject2) | [Live page](https://srinipusuluri.github.io/createnyproject2/) | Starter website placeholder. |
 | 2026-12-06 | [aiworld_course_advisor](https://github.com/srinipusuluri/aiworld_course_advisor) | [Live page](https://srinipusuluri.github.io/aiworld_course_advisor/) | AIVU Course Advisor: A RAG and context-graph chatbot for the AI Virtual University portal that asks about a student's background and recommends the next courses. |
 | 2026-12-06 | [llm_playground](https://github.com/srinipusuluri/llm_playground) | [Live page](https://srinipusuluri.github.io/llm_playground/) | LLM Playground (LLM Visualizer): An interactive visualization of a real tiny Transformer: tokens, embeddings, attention, next-word prediction and sampling. |
 | 2026-12-06 | [ml-playground](https://github.com/srinipusuluri/ml-playground) | [Live page](https://srinipusuluri.github.io/ml-playground/) | ML Playground: An interactive, offline, single-page app that teaches machine learning algorithms to high school students. |
