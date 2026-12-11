@@ -5,7 +5,7 @@
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
 - **232** public repositories
-- **180** with a live GitHub Pages site
+- **177** with a live GitHub Pages site
 - Last updated: 2026-12-11
 
 ## Contents
@@ -90,7 +90,7 @@ Created since 2026-09-11, newest first.
 | 2026-11-05 | [ai2026nov-portal](https://github.com/srinipusuluri/ai2026nov-portal) | [Live page](https://srinipusuluri.github.io/ai2026nov-portal/) | AI Mastery — End-to-End Learning Portal: End-to-end AI Master Learning Portal: in-depth lessons on AI, ML, deep learning, LLMs, RAG, agents, MCP, governance, evaluation and MLOps. |
 | 2026-10-15 | [100agents](https://github.com/srinipusuluri/100agents) | [Live page](https://srinipusuluri.github.io/100agents/) | 100 AI Agents |
 | 2026-10-10 | [quantum-basics](https://github.com/srinipusuluri/quantum-basics) | [Live page](https://srinipusuluri.github.io/quantum-basics/) | Quantum ML Lab \| Explore • Build • Collaborate - Quantum Machine LearningExplore. Build. Benchmark. |
-| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | [Live page](https://srinipusuluri.github.io/ai-everything-book/) | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
+| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | — | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
 
 ## All repositories
 
@@ -169,7 +169,7 @@ Newest first.
 | 2026-11-05 | [ai2026nov-portal](https://github.com/srinipusuluri/ai2026nov-portal) | [Live page](https://srinipusuluri.github.io/ai2026nov-portal/) | AI Mastery — End-to-End Learning Portal: End-to-end AI Master Learning Portal: in-depth lessons on AI, ML, deep learning, LLMs, RAG, agents, MCP, governance, evaluation and MLOps. |
 | 2026-10-15 | [100agents](https://github.com/srinipusuluri/100agents) | [Live page](https://srinipusuluri.github.io/100agents/) | 100 AI Agents |
 | 2026-10-10 | [quantum-basics](https://github.com/srinipusuluri/quantum-basics) | [Live page](https://srinipusuluri.github.io/quantum-basics/) | Quantum ML Lab \| Explore • Build • Collaborate - Quantum Machine LearningExplore. Build. Benchmark. |
-| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | [Live page](https://srinipusuluri.github.io/ai-everything-book/) | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
+| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | — | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
 | 2026-09-04 | [ai-advanced-blueprints](https://github.com/srinipusuluri/ai-advanced-blueprints) | [Live page](https://srinipusuluri.github.io/ai-advanced-blueprints/) | Thirteen AI Blueprints: A sheet set of thirteen enterprise AI project concepts — RAG, MCP, agents, evaluation, observability and security — presented as one tabbed HTML page with 27 Mermaid diagrams. |
 | 2026-09-04 | [arxiv-search-2026](https://github.com/srinipusuluri/arxiv-search-2026) | — | ArXiv Semantic Research Radar: A single-file research dashboard for scanning arXiv by topic. |
 | 2026-08-29 | [ClaudeLearningHub](https://github.com/srinipusuluri/ClaudeLearningHub) | [Live page](https://srinipusuluri.github.io/ClaudeLearningHub/) | Claude Learning Hub — Master the Claude API - Learn Claude by Anthropicfrom zero to advanced |
@@ -199,7 +199,7 @@ Newest first.
 | 2026-05-28 | [claude-zero-to-hero](https://github.com/srinipusuluri/claude-zero-to-hero) | [Live page](https://srinipusuluri.github.io/claude-zero-to-hero/) | 🌐 Live Portal • 📚 Learn • ⌨️ Commands • 💡 Agent Ideas • 🎓 Certification |
 | 2026-05-27 | [sfdc-to-ai](https://github.com/srinipusuluri/sfdc-to-ai) | [Live page](https://srinipusuluri.github.io/sfdc-to-ai/) | 🚀 Salesforce → AI Architect Transition Portal: Your complete blueprint to evolve from Salesforce professional into an AI-powered enterprise architect. |
 | 2026-05-26 | [Learn_telugu_30_days](https://github.com/srinipusuluri/Learn_telugu_30_days) | [Live page](https://srinipusuluri.github.io/Learn_telugu_30_days/) | Telugu Learning Portal — Learn Telugu in 30 Days! 🌟: A fun, interactive web app for English-speaking kids (ages 5–10) to learn Telugu letters, words, and sentences through a structured 30-day plan with quizzes. |
-| 2026-05-26 | [uscis-citizinship-test](https://github.com/srinipusuluri/uscis-citizinship-test) | [Live page](https://srinipusuluri.github.io/uscis-citizinship-test/) | 🇺🇸 USCIS Naturalization Interview Prep — Complete Guide: Built for Employment-Based (EB) Green Card holders completing their 5-year LPR requirement A single-page, zero-dependency web app to pass the USCIS citizenship interview on the first attempt. |
+| 2026-05-26 | [uscis-citizinship-test](https://github.com/srinipusuluri/uscis-citizinship-test) | — | 🇺🇸 USCIS Naturalization Interview Prep — Complete Guide: Built for Employment-Based (EB) Green Card holders completing their 5-year LPR requirement A single-page, zero-dependency web app to pass the USCIS citizenship interview on the first attempt. |
 | 2026-05-25 | [cpq-data-sync-agent](https://github.com/srinipusuluri/cpq-data-sync-agent) | [Live page](https://srinipusuluri.github.io/cpq-data-sync-agent/) | A Claude Code plugin that synchronizes Salesforce CPQ metadata and record data between sandbox environments — with hardcoded ID detection, dependency-aware upsert, and full audit logging. |
 | 2026-05-24 | [claude-tutor](https://github.com/srinipusuluri/claude-tutor) | [Live page](https://srinipusuluri.github.io/claude-tutor/) | Claude Code Tutor — 30-Day High School Edition: An interactive, self-contained HTML visualizer that teaches Claude Code from zero to building real AI agents in 30 days. |
 | 2026-05-24 | [how-to-use-copilot-with-sfdc](https://github.com/srinipusuluri/how-to-use-copilot-with-sfdc) | [Live page](https://srinipusuluri.github.io/how-to-use-copilot-with-sfdc/) | How to Use Copilot with Salesforce (SFDC): 18 specialized AI agents covering every phase of Salesforce development — from Jira ticket to production deployment — with built-in observability, security, and documentation. |
@@ -294,7 +294,7 @@ Newest first.
 | 2025-10-14 | [atforall-agenticcrmv.9](https://github.com/srinipusuluri/atforall-agenticcrmv.9) | — | AI-Powered CRM Chat Application v9.0: An advanced Customer Relationship Management (CRM) system with integrated AI-powered chat interface, featuring intelligent conversational assistance, real-time data analytics, and comprehensive business process automation. |
 | 2025-10-14 | [atforall-agenticcrmv1](https://github.com/srinipusuluri/atforall-agenticcrmv1) | [Live page](https://srinipusuluri.github.io/atforall-agenticcrmv1/) | AI-Powered CRM Application: The very first public version of- A comprehensive Customer Relationship Management (CRM) system built with FastAPI backend and Streamlit frontend, featuring AI assistance capabilities. |
 | 2025-10-14 | [resume](https://github.com/srinipusuluri/resume) | [Live page](https://srinipusuluri.github.io/resume/) | SRINIVASA (SRINI) PUSULURI Senior AI Architect \| CRM AI Transformation Leader \| Agentic AI Innovator 📍 [Frisco, TX USA] \| 🌐 https://www.linkedin.com/in/pusulurisrinivasa/ \| ✉️ psrao.hclt@gmail.com \| Github:... |
-| 2025-10-13 | [SinglePageWebApps](https://github.com/srinipusuluri/SinglePageWebApps) | [Live page](https://srinipusuluri.github.io/SinglePageWebApps/) | SinglePageWebApps |
+| 2025-10-13 | [SinglePageWebApps](https://github.com/srinipusuluri/SinglePageWebApps) | — | SinglePageWebApps |
 | 2025-10-12 | [ios_pytutor](https://github.com/srinipusuluri/ios_pytutor) | [Live page](https://srinipusuluri.github.io/ios_pytutor/) | Privacy Policy - Brainer - Privacy Policy for Brainer |
 | 2025-10-10 | [crm_redact_pii_about](https://github.com/srinipusuluri/crm_redact_pii_about) | [Live page](https://srinipusuluri.github.io/crm_redact_pii_about/) | Multimodal Detection App - Intelligent Video Surveillance & Privacy Protection |
 | 2025-10-09 | [creditcard_statement_analyzer](https://github.com/srinipusuluri/creditcard_statement_analyzer) | [Live page](https://srinipusuluri.github.io/creditcard_statement_analyzer/) | https://srinipusuluri.github.io/creditcardstatementanalyzer/ |
