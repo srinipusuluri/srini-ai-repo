@@ -4,9 +4,9 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **232** public repositories
+- **258** public repositories
 - **177** with a live GitHub Pages site
-- Last updated: 2026-12-11
+- Last updated: 2026-12-13
 
 ## Contents
 
@@ -15,10 +15,36 @@ An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce
 
 ## Recent repositories (last 3 months)
 
-Created since 2026-09-11, newest first.
+Created since 2026-09-13, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | — | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
+| 2026-12-11 | [ai-python-25-website-data-extractor](https://github.com/srinipusuluri/ai-python-25-website-data-extractor) | — | AI Python Projects Basics 25: Website Data Extractor. Read a public webpage and extract its title and a sample of its links. |
+| 2026-12-11 | [ai-python-24-flashcard-quiz](https://github.com/srinipusuluri/ai-python-24-flashcard-quiz) | — | AI Python Projects Basics 24: Flashcard Quiz. Ask simple study questions, check answers and calculate a quiz score. |
+| 2026-12-11 | [ai-python-23-contact-book](https://github.com/srinipusuluri/ai-python-23-contact-book) | — | AI Python Projects Basics 23: Contact Book. Save contact names and phone numbers in a small SQLite database. |
+| 2026-12-11 | [ai-python-22-barcode-generator](https://github.com/srinipusuluri/ai-python-22-barcode-generator) | — | AI Python Projects Basics 22: Barcode Generator. Create a Code 128 barcode image from a product code or text. |
+| 2026-12-11 | [ai-python-21-file-organizer](https://github.com/srinipusuluri/ai-python-21-file-organizer) | — | AI Python Projects Basics 21: File Organizer. Sort files into folders based on their file extensions. |
+| 2026-12-11 | [ai-python-20-email-validator](https://github.com/srinipusuluri/ai-python-20-email-validator) | — | AI Python Projects Basics 20: Email Validator. Check whether an email address has a basic valid-looking structure. |
+| 2026-12-11 | [ai-python-19-typing-speed-test](https://github.com/srinipusuluri/ai-python-19-typing-speed-test) | — | AI Python Projects Basics 19: Typing Speed Test. Measure typing time, estimate words per minute and compare the typed sentence. |
+| 2026-12-11 | [ai-python-18-birthday-countdown](https://github.com/srinipusuluri/ai-python-18-birthday-countdown) | — | AI Python Projects Basics 18: Birthday Countdown. Calculate how many days remain until a person's next birthday. |
+| 2026-12-11 | [ai-python-17-currency-converter](https://github.com/srinipusuluri/ai-python-17-currency-converter) | — | AI Python Projects Basics 17: Currency Converter. Convert an amount from one currency to another using an online exchange-rate feed. |
+| 2026-12-11 | [ai-python-16-weather-application](https://github.com/srinipusuluri/ai-python-16-weather-application) | — | AI Python Projects Basics 16: Weather Application. Request current weather details for a city from an online weather service. |
+| 2026-12-11 | [ai-python-15-csv-visualizer](https://github.com/srinipusuluri/ai-python-15-csv-visualizer) | — | AI Python Projects Basics 15: CSV Visualizer. Read a CSV spreadsheet and turn one numeric column into a chart. |
+| 2026-12-11 | [ai-python-14-image-resizer](https://github.com/srinipusuluri/ai-python-14-image-resizer) | — | AI Python Projects Basics 14: Image Resizer. Resize an uploaded image while preserving its proportions. |
+| 2026-12-11 | [ai-python-13-pdf-merger](https://github.com/srinipusuluri/ai-python-13-pdf-merger) | — | AI Python Projects Basics 13: PDF Merger. Combine several PDF documents into one downloadable PDF file. |
+| 2026-12-11 | [ai-python-12-to-do-list](https://github.com/srinipusuluri/ai-python-12-to-do-list) | — | AI Python Projects Basics 12: To Do List. Collect a list of tasks and display them as a numbered to-do list. |
+| 2026-12-11 | [ai-python-11-expense-tracker](https://github.com/srinipusuluri/ai-python-11-expense-tracker) | — | AI Python Projects Basics 11: Expense Tracker. Collect expense names and amounts, list them and calculate the total spent. |
+| 2026-12-11 | [ai-python-10-rock-paper-scissors](https://github.com/srinipusuluri/ai-python-10-rock-paper-scissors) | — | AI Python Projects Basics 10: Rock Paper Scissors. Play Rock, Paper, Scissors against a computer that makes a random choice. |
+| 2026-12-11 | [ai-python-09-number-guessing-game](https://github.com/srinipusuluri/ai-python-09-number-guessing-game) | — | AI Python Projects Basics 09: Number Guessing Game. Let a player guess a hidden number and receive a higher-or-lower hint. |
+| 2026-12-11 | [ai-python-08-dice-simulator](https://github.com/srinipusuluri/ai-python-08-dice-simulator) | — | AI Python Projects Basics 08: Dice Simulator. Simulate throwing a six-sided die and show a random result. |
+| 2026-12-11 | [ai-python-07-random-color-generator](https://github.com/srinipusuluri/ai-python-07-random-color-generator) | — | AI Python Projects Basics 07: Random Color Generator. Generate a random color and show its HEX code and a color swatch. |
+| 2026-12-11 | [ai-python-06-speech-to-text](https://github.com/srinipusuluri/ai-python-06-speech-to-text) | — | AI Python Projects Basics 06: Speech To Text. Convert an uploaded speech recording into written words using speech recognition. |
+| 2026-12-11 | [ai-python-05-text-to-speech](https://github.com/srinipusuluri/ai-python-05-text-to-speech) | — | AI Python Projects Basics 05: Text To Speech. Convert written words into spoken audio so a computer can read text aloud. |
+| 2026-12-11 | [ai-python-04-stopwatch](https://github.com/srinipusuluri/ai-python-04-stopwatch) | — | AI Python Projects Basics 04: Stopwatch. Measure how much time passes between a start action and a stop action. |
+| 2026-12-11 | [ai-python-03-calculator](https://github.com/srinipusuluri/ai-python-03-calculator) | — | AI Python Projects Basics 03: Calculator. A simple calculator for basic arithmetic on two numbers. |
+| 2026-12-11 | [ai-python-02-password-generator](https://github.com/srinipusuluri/ai-python-02-password-generator) | — | AI Python Projects Basics 02: Password Generator. Create a hard-to-guess password by randomly combining letters, digits and symbols. |
+| 2026-12-11 | [ai-python-01-qr-code-generator](https://github.com/srinipusuluri/ai-python-01-qr-code-generator) | — | AI Python Projects Basics 01: QR Code Generator. Turn a web address or a short message into a QR code that a phone camera can scan. |
 | 2026-12-11 | [quantum_cybersecurity_academy](https://github.com/srinipusuluri/quantum_cybersecurity_academy) | [Live page](https://srinipusuluri.github.io/quantum_cybersecurity_academy/) | Quantum & Cybersecurity Academy: A high-school-to-expert roadmap to build the next generation of cyber and quantum thinkers. |
 | 2026-12-11 | [llm_benchmarks_evals_lab](https://github.com/srinipusuluri/llm_benchmarks_evals_lab) | [Live page](https://srinipusuluri.github.io/llm_benchmarks_evals_lab/) | LLM Benchmarks & Evals — AI Evaluation Lab: A hands-on lab on LLM benchmarks versus evals: evaluating LLMs, RAG and AI agents in Python with RAGAS, DeepEval and LLM-as-a-judge, plus release thresholds and a Customer 360 capstone. |
 | 2026-12-11 | [data_ai_platforms_academy](https://github.com/srinipusuluri/data_ai_platforms_academy) | [Live page](https://srinipusuluri.github.io/data_ai_platforms_academy/) | Data + AI Platform Academy: An interactive single-page portal on Datadog, Snowflake and Databricks and how they fit together in enterprise AI: architectures, setup, labs, job market and interview prep. |
@@ -98,6 +124,32 @@ Newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | — | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
+| 2026-12-11 | [ai-python-25-website-data-extractor](https://github.com/srinipusuluri/ai-python-25-website-data-extractor) | — | AI Python Projects Basics 25: Website Data Extractor. Read a public webpage and extract its title and a sample of its links. |
+| 2026-12-11 | [ai-python-24-flashcard-quiz](https://github.com/srinipusuluri/ai-python-24-flashcard-quiz) | — | AI Python Projects Basics 24: Flashcard Quiz. Ask simple study questions, check answers and calculate a quiz score. |
+| 2026-12-11 | [ai-python-23-contact-book](https://github.com/srinipusuluri/ai-python-23-contact-book) | — | AI Python Projects Basics 23: Contact Book. Save contact names and phone numbers in a small SQLite database. |
+| 2026-12-11 | [ai-python-22-barcode-generator](https://github.com/srinipusuluri/ai-python-22-barcode-generator) | — | AI Python Projects Basics 22: Barcode Generator. Create a Code 128 barcode image from a product code or text. |
+| 2026-12-11 | [ai-python-21-file-organizer](https://github.com/srinipusuluri/ai-python-21-file-organizer) | — | AI Python Projects Basics 21: File Organizer. Sort files into folders based on their file extensions. |
+| 2026-12-11 | [ai-python-20-email-validator](https://github.com/srinipusuluri/ai-python-20-email-validator) | — | AI Python Projects Basics 20: Email Validator. Check whether an email address has a basic valid-looking structure. |
+| 2026-12-11 | [ai-python-19-typing-speed-test](https://github.com/srinipusuluri/ai-python-19-typing-speed-test) | — | AI Python Projects Basics 19: Typing Speed Test. Measure typing time, estimate words per minute and compare the typed sentence. |
+| 2026-12-11 | [ai-python-18-birthday-countdown](https://github.com/srinipusuluri/ai-python-18-birthday-countdown) | — | AI Python Projects Basics 18: Birthday Countdown. Calculate how many days remain until a person's next birthday. |
+| 2026-12-11 | [ai-python-17-currency-converter](https://github.com/srinipusuluri/ai-python-17-currency-converter) | — | AI Python Projects Basics 17: Currency Converter. Convert an amount from one currency to another using an online exchange-rate feed. |
+| 2026-12-11 | [ai-python-16-weather-application](https://github.com/srinipusuluri/ai-python-16-weather-application) | — | AI Python Projects Basics 16: Weather Application. Request current weather details for a city from an online weather service. |
+| 2026-12-11 | [ai-python-15-csv-visualizer](https://github.com/srinipusuluri/ai-python-15-csv-visualizer) | — | AI Python Projects Basics 15: CSV Visualizer. Read a CSV spreadsheet and turn one numeric column into a chart. |
+| 2026-12-11 | [ai-python-14-image-resizer](https://github.com/srinipusuluri/ai-python-14-image-resizer) | — | AI Python Projects Basics 14: Image Resizer. Resize an uploaded image while preserving its proportions. |
+| 2026-12-11 | [ai-python-13-pdf-merger](https://github.com/srinipusuluri/ai-python-13-pdf-merger) | — | AI Python Projects Basics 13: PDF Merger. Combine several PDF documents into one downloadable PDF file. |
+| 2026-12-11 | [ai-python-12-to-do-list](https://github.com/srinipusuluri/ai-python-12-to-do-list) | — | AI Python Projects Basics 12: To Do List. Collect a list of tasks and display them as a numbered to-do list. |
+| 2026-12-11 | [ai-python-11-expense-tracker](https://github.com/srinipusuluri/ai-python-11-expense-tracker) | — | AI Python Projects Basics 11: Expense Tracker. Collect expense names and amounts, list them and calculate the total spent. |
+| 2026-12-11 | [ai-python-10-rock-paper-scissors](https://github.com/srinipusuluri/ai-python-10-rock-paper-scissors) | — | AI Python Projects Basics 10: Rock Paper Scissors. Play Rock, Paper, Scissors against a computer that makes a random choice. |
+| 2026-12-11 | [ai-python-09-number-guessing-game](https://github.com/srinipusuluri/ai-python-09-number-guessing-game) | — | AI Python Projects Basics 09: Number Guessing Game. Let a player guess a hidden number and receive a higher-or-lower hint. |
+| 2026-12-11 | [ai-python-08-dice-simulator](https://github.com/srinipusuluri/ai-python-08-dice-simulator) | — | AI Python Projects Basics 08: Dice Simulator. Simulate throwing a six-sided die and show a random result. |
+| 2026-12-11 | [ai-python-07-random-color-generator](https://github.com/srinipusuluri/ai-python-07-random-color-generator) | — | AI Python Projects Basics 07: Random Color Generator. Generate a random color and show its HEX code and a color swatch. |
+| 2026-12-11 | [ai-python-06-speech-to-text](https://github.com/srinipusuluri/ai-python-06-speech-to-text) | — | AI Python Projects Basics 06: Speech To Text. Convert an uploaded speech recording into written words using speech recognition. |
+| 2026-12-11 | [ai-python-05-text-to-speech](https://github.com/srinipusuluri/ai-python-05-text-to-speech) | — | AI Python Projects Basics 05: Text To Speech. Convert written words into spoken audio so a computer can read text aloud. |
+| 2026-12-11 | [ai-python-04-stopwatch](https://github.com/srinipusuluri/ai-python-04-stopwatch) | — | AI Python Projects Basics 04: Stopwatch. Measure how much time passes between a start action and a stop action. |
+| 2026-12-11 | [ai-python-03-calculator](https://github.com/srinipusuluri/ai-python-03-calculator) | — | AI Python Projects Basics 03: Calculator. A simple calculator for basic arithmetic on two numbers. |
+| 2026-12-11 | [ai-python-02-password-generator](https://github.com/srinipusuluri/ai-python-02-password-generator) | — | AI Python Projects Basics 02: Password Generator. Create a hard-to-guess password by randomly combining letters, digits and symbols. |
+| 2026-12-11 | [ai-python-01-qr-code-generator](https://github.com/srinipusuluri/ai-python-01-qr-code-generator) | — | AI Python Projects Basics 01: QR Code Generator. Turn a web address or a short message into a QR code that a phone camera can scan. |
 | 2026-12-11 | [quantum_cybersecurity_academy](https://github.com/srinipusuluri/quantum_cybersecurity_academy) | [Live page](https://srinipusuluri.github.io/quantum_cybersecurity_academy/) | Quantum & Cybersecurity Academy: A high-school-to-expert roadmap to build the next generation of cyber and quantum thinkers. |
 | 2026-12-11 | [llm_benchmarks_evals_lab](https://github.com/srinipusuluri/llm_benchmarks_evals_lab) | [Live page](https://srinipusuluri.github.io/llm_benchmarks_evals_lab/) | LLM Benchmarks & Evals — AI Evaluation Lab: A hands-on lab on LLM benchmarks versus evals: evaluating LLMs, RAG and AI agents in Python with RAGAS, DeepEval and LLM-as-a-judge, plus release thresholds and a Customer 360 capstone. |
 | 2026-12-11 | [data_ai_platforms_academy](https://github.com/srinipusuluri/data_ai_platforms_academy) | [Live page](https://srinipusuluri.github.io/data_ai_platforms_academy/) | Data + AI Platform Academy: An interactive single-page portal on Datadog, Snowflake and Databricks and how they fit together in enterprise AI: architectures, setup, labs, job market and interview prep. |
