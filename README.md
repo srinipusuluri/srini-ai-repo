@@ -5,7 +5,7 @@
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
 - **258** public repositories
-- **177** with a live GitHub Pages site
+- **178** with a live GitHub Pages site
 - Last updated: 2026-12-13
 
 ## Contents
@@ -19,7 +19,7 @@ Created since 2026-09-13, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
-| 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | — | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
+| 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | [Live page](https://srinipusuluri.github.io/python_ebook/) | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
 | 2026-12-11 | [ai-python-25-website-data-extractor](https://github.com/srinipusuluri/ai-python-25-website-data-extractor) | — | AI Python Projects Basics 25: Website Data Extractor. Read a public webpage and extract its title and a sample of its links. |
 | 2026-12-11 | [ai-python-24-flashcard-quiz](https://github.com/srinipusuluri/ai-python-24-flashcard-quiz) | — | AI Python Projects Basics 24: Flashcard Quiz. Ask simple study questions, check answers and calculate a quiz score. |
 | 2026-12-11 | [ai-python-23-contact-book](https://github.com/srinipusuluri/ai-python-23-contact-book) | — | AI Python Projects Basics 23: Contact Book. Save contact names and phone numbers in a small SQLite database. |
@@ -124,7 +124,7 @@ Newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
-| 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | — | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
+| 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | [Live page](https://srinipusuluri.github.io/python_ebook/) | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
 | 2026-12-11 | [ai-python-25-website-data-extractor](https://github.com/srinipusuluri/ai-python-25-website-data-extractor) | — | AI Python Projects Basics 25: Website Data Extractor. Read a public webpage and extract its title and a sample of its links. |
 | 2026-12-11 | [ai-python-24-flashcard-quiz](https://github.com/srinipusuluri/ai-python-24-flashcard-quiz) | — | AI Python Projects Basics 24: Flashcard Quiz. Ask simple study questions, check answers and calculate a quiz score. |
 | 2026-12-11 | [ai-python-23-contact-book](https://github.com/srinipusuluri/ai-python-23-contact-book) | — | AI Python Projects Basics 23: Contact Book. Save contact names and phone numbers in a small SQLite database. |
