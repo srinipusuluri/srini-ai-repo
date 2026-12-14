@@ -4,8 +4,8 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **233** public repositories
-- **178** with a live GitHub Pages site
+- **235** public repositories
+- **180** with a live GitHub Pages site
 - Last updated: 2026-12-13
 
 ## Contents
@@ -19,6 +19,8 @@ Created since 2026-09-13, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-13 | [google_adk_learning_academy](https://github.com/srinipusuluri/google_adk_learning_academy) | [Live page](https://srinipusuluri.github.io/google_adk_learning_academy/) | Google ADK Academy: a zero-to-production portal for building AI agents and shipping them on Google Cloud. |
+| 2026-12-12 | [fde_projects](https://github.com/srinipusuluri/fde_projects) | — | Forward Deployed Engineer (FDE) projects. Content coming soon. |
 | 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | [Live page](https://srinipusuluri.github.io/python_ebook/) | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
 | 2026-12-11 | [quantum_cybersecurity_academy](https://github.com/srinipusuluri/quantum_cybersecurity_academy) | [Live page](https://srinipusuluri.github.io/quantum_cybersecurity_academy/) | Quantum & Cybersecurity Academy: A high-school-to-expert roadmap to build the next generation of cyber and quantum thinkers. |
 | 2026-12-11 | [llm_benchmarks_evals_lab](https://github.com/srinipusuluri/llm_benchmarks_evals_lab) | [Live page](https://srinipusuluri.github.io/llm_benchmarks_evals_lab/) | LLM Benchmarks & Evals — AI Evaluation Lab: A hands-on lab on LLM benchmarks versus evals: evaluating LLMs, RAG and AI agents in Python with RAGAS, DeepEval and LLM-as-a-judge, plus release thresholds and a Customer 360 capstone. |
@@ -99,6 +101,8 @@ Newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-13 | [google_adk_learning_academy](https://github.com/srinipusuluri/google_adk_learning_academy) | [Live page](https://srinipusuluri.github.io/google_adk_learning_academy/) | Google ADK Academy: a zero-to-production portal for building AI agents and shipping them on Google Cloud. |
+| 2026-12-12 | [fde_projects](https://github.com/srinipusuluri/fde_projects) | — | Forward Deployed Engineer (FDE) projects. Content coming soon. |
 | 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | [Live page](https://srinipusuluri.github.io/python_ebook/) | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
 | 2026-12-11 | [quantum_cybersecurity_academy](https://github.com/srinipusuluri/quantum_cybersecurity_academy) | [Live page](https://srinipusuluri.github.io/quantum_cybersecurity_academy/) | Quantum & Cybersecurity Academy: A high-school-to-expert roadmap to build the next generation of cyber and quantum thinkers. |
 | 2026-12-11 | [llm_benchmarks_evals_lab](https://github.com/srinipusuluri/llm_benchmarks_evals_lab) | [Live page](https://srinipusuluri.github.io/llm_benchmarks_evals_lab/) | LLM Benchmarks & Evals — AI Evaluation Lab: A hands-on lab on LLM benchmarks versus evals: evaluating LLMs, RAG and AI agents in Python with RAGAS, DeepEval and LLM-as-a-judge, plus release thresholds and a Customer 360 capstone. |
@@ -181,7 +185,7 @@ Newest first.
 | 2026-08-24 | [aistationnew](https://github.com/srinipusuluri/aistationnew) | [Live page](https://srinipusuluri.github.io/aistationnew/) | Enterprise AI Transformation Factory — strategy, agents, accelerators, AI talent and managed AI operations. |
 | 2026-08-15 | [Salesforce-_Custom_Apex-_MCP_Claude](https://github.com/srinipusuluri/Salesforce-_Custom_Apex-_MCP_Claude) | [Live page](https://srinipusuluri.github.io/Salesforce-_Custom_Apex-_MCP_Claude/) | Salesforce Apex + MCP + Claude — End-to-End Guide - Salesforce Custom Apex + MCP + Claude |
 | 2026-08-14 | [AWS-Agent-Deploy-Methods](https://github.com/srinipusuluri/AWS-Agent-Deploy-Methods) | [Live page](https://srinipusuluri.github.io/AWS-Agent-Deploy-Methods/) | AWS AI Agent Deployment Atlas — QR Edition - Ship your AI agent on AWS.Twelve ways, one map, real code. |
-| 2026-08-06 | [ai_architect_interview_prep](https://github.com/srinipusuluri/ai_architect_interview_prep) | [Live page](https://srinipusuluri.github.io/ai_architect_interview_prep/) | Claude Artifact: Try out Artifacts created by Claude users |
+| 2026-08-06 | [ai_architect_interview_prep](https://github.com/srinipusuluri/ai_architect_interview_prep) | [Live page](https://srinipusuluri.github.io/ai_architect_interview_prep/) | AI Solutions Engineer interview prep deck: verified questions and the agent stack you may be asked to draw. |
 | 2026-07-29 | [ai-solutions-architect-1000-questions](https://github.com/srinipusuluri/ai-solutions-architect-1000-questions) | [Live page](https://srinipusuluri.github.io/ai-solutions-architect-1000-questions/) | Target roles: AI Solutions Architect, Principal AI Architect, Applied AI Architect, Forward Deployed Architect Target companies: Microsoft, Amazon (AWS), OpenAI, Anthropic, Salesforce, Google (Cloud/DeepMind) |
 | 2026-07-29 | [ai-systems-design-1000-interview-questions](https://github.com/srinipusuluri/ai-systems-design-1000-interview-questions) | [Live page](https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/) | Domain 1 — LLM Fundamentals (50 Questions): Difficulty legend: 🟢 Foundational · 🟡 Intermediate · 🔴 Senior/Staff Use: Warm-up round for AI architect interviews. Every question should be answerable in 3–6 minutes with a diagram or a trade-off table. |
 | 2026-07-23 | [ClaudeCertifiedArchitectFoundationsPortal](https://github.com/srinipusuluri/ClaudeCertifiedArchitectFoundationsPortal) | [Live page](https://srinipusuluri.github.io/ClaudeCertifiedArchitectFoundationsPortal/) | Claude Certified Architect — Foundations Study Portal - Claude Certified ArchitectFoundations Portal |
@@ -278,9 +282,9 @@ Newest first.
 | 2025-11-02 | [advanced_rag](https://github.com/srinipusuluri/advanced_rag) | [Live page](https://srinipusuluri.github.io/advanced_rag/) | 🤖 AI Architect 2026 - Complete Self-Learning Guide: 🚀 Your comprehensive journey to becoming an AI Architect in 2026 |
 | 2025-11-02 | [genai-nvidia](https://github.com/srinipusuluri/genai-nvidia) | [Live page](https://srinipusuluri.github.io/genai-nvidia/) | NVIDIA Generative AI LLM Certification Study Guide: A comprehensive, interactive web application designed to help you prepare for the NVIDIA-Certified Associate: Generative AI LLM Professional certification exam. |
 | 2025-11-01 | [ai_architect_2026](https://github.com/srinipusuluri/ai_architect_2026) | — | 🤖 AI Architect 2026 - Complete Self-Learning Guide: 🚀 Your comprehensive journey to becoming an AI Architect in 2026 |
-| 2025-10-26 | [sfdc-adminX](https://github.com/srinipusuluri/sfdc-adminX) | — | sfdc adminX |
-| 2025-10-26 | [sfdcc-adminX](https://github.com/srinipusuluri/sfdcc-adminX) | — | sfdcc adminX |
-| 2025-10-23 | [llm-finetunew-steps](https://github.com/srinipusuluri/llm-finetunew-steps) | — | llm finetunew steps |
+| 2025-10-26 | [sfdc-adminX](https://github.com/srinipusuluri/sfdc-adminX) | — | AI agent learning hub with a tabbed end-to-end guide to building an AI agent, plus sample apps. |
+| 2025-10-26 | [sfdcc-adminX](https://github.com/srinipusuluri/sfdcc-adminX) | — | Placeholder repository, content coming soon. |
+| 2025-10-23 | [llm-finetunew-steps](https://github.com/srinipusuluri/llm-finetunew-steps) | — | AI agent learning hub and sample apps for working with LLM agents. |
 | 2025-10-22 | [ai-research-papers](https://github.com/srinipusuluri/ai-research-papers) | [Live page](https://srinipusuluri.github.io/ai-research-papers/) | AI / ML / LLM / RAG — arXiv Research Assistant: A beautiful, lightweight Streamlit app that lists recent AI/ML/LLM/RAG papers from arXiv, enriches them with Semantic Scholar citation counts, and shows clean summaries (abstract-based by default, optional... |
 | 2025-10-21 | [ai_architect_primer](https://github.com/srinipusuluri/ai_architect_primer) | — | AI Architect Primer: Complete AI/ML/LLM Learning Platform: 🚀 Master the complete AI/ML ecosystem from foundational concepts to production deployment |
 | 2025-10-21 | [AI_FOR_ALL_Agentic_AI_Hub](https://github.com/srinipusuluri/AI_FOR_ALL_Agentic_AI_Hub) | [Live page](https://srinipusuluri.github.io/AI_FOR_ALL_Agentic_AI_Hub/) | AI/ML/LLM Comprehensive Framework Guide |
@@ -289,20 +293,20 @@ Newest first.
 | 2025-10-20 | [groqsample](https://github.com/srinipusuluri/groqsample) | — | Finance AI Advisor: A Streamlit-based financial advisor application that uses local Ollama models to provide AI-powered financial guidance. |
 | 2025-10-19 | [btcdemo](https://github.com/srinipusuluri/btcdemo) | — | A multi-escrow marketplace with resilient background indexer for processing on-chain events. Built with Solidity, Next.js, PostgreSQL, Redis, and BullMQ. |
 | 2025-10-19 | [sso-one-login-demo](https://github.com/srinipusuluri/sso-one-login-demo) | — | OneLogin SAML 2.0 SSO Integration: A comprehensive implementation of Single Sign-On (SSO) using OneLogin's SAML 2.0 protocol with Node.js, Express, and Passport.js. This demo application showcases enterprise-level authentication integration. |
-| 2025-10-18 | [ai-security](https://github.com/srinipusuluri/ai-security) | — | ai security |
+| 2025-10-18 | [ai-security](https://github.com/srinipusuluri/ai-security) | — | AI security notes and resources. Placeholder, content coming soon. |
 | 2025-10-18 | [universal_ai_chatbot](https://github.com/srinipusuluri/universal_ai_chatbot) | — | 🤖 Universal AI Chatbot (Multimodal): A powerful, industry-adaptive AI chatbot with multimodal capabilities including text, voice, and image processing. Built with Streamlit and integrated with OpenAI's latest models for enterprise-grade conversational AI. |
 | 2025-10-17 | [yolo_vision_usecases](https://github.com/srinipusuluri/yolo_vision_usecases) | — | 🎯 YOLO Vision Models - Comprehensive Use Cases Platform: Welcome to the most comprehensive YOLO-powered vision analytics suite! |
 | 2025-10-15 | [ai-for-all-global-university](https://github.com/srinipusuluri/ai-for-all-global-university) | [Live page](https://srinipusuluri.github.io/ai-for-all-global-university/) | 🤖 AI for All Virtual University: Mission: Enable everyone to learn and build AI step by step. Vision: Democratize AI so it's accessible to all, empowering innovation. Goal: Empowering global AI education for everyone, everywhere. |
 | 2025-10-14 | [atforall-agenticcrmv.9](https://github.com/srinipusuluri/atforall-agenticcrmv.9) | — | AI-Powered CRM Chat Application v9.0: An advanced Customer Relationship Management (CRM) system with integrated AI-powered chat interface, featuring intelligent conversational assistance, real-time data analytics, and comprehensive business process automation. |
 | 2025-10-14 | [atforall-agenticcrmv1](https://github.com/srinipusuluri/atforall-agenticcrmv1) | [Live page](https://srinipusuluri.github.io/atforall-agenticcrmv1/) | AI-Powered CRM Application: The very first public version of- A comprehensive Customer Relationship Management (CRM) system built with FastAPI backend and Streamlit frontend, featuring AI assistance capabilities. |
 | 2025-10-14 | [resume](https://github.com/srinipusuluri/resume) | [Live page](https://srinipusuluri.github.io/resume/) | SRINIVASA (SRINI) PUSULURI Senior AI Architect \| CRM AI Transformation Leader \| Agentic AI Innovator 📍 [Frisco, TX USA] \| 🌐 https://www.linkedin.com/in/pusulurisrinivasa/ \| ✉️ psrao.hclt@gmail.com \| Github:... |
-| 2025-10-13 | [SinglePageWebApps](https://github.com/srinipusuluri/SinglePageWebApps) | — | SinglePageWebApps |
+| 2025-10-13 | [SinglePageWebApps](https://github.com/srinipusuluri/SinglePageWebApps) | — | A collection of single-page web apps: AI For All guide, Transformer explainer, n8n, Swift and vLLM pages. |
 | 2025-10-12 | [ios_pytutor](https://github.com/srinipusuluri/ios_pytutor) | [Live page](https://srinipusuluri.github.io/ios_pytutor/) | Privacy Policy - Brainer - Privacy Policy for Brainer |
 | 2025-10-10 | [crm_redact_pii_about](https://github.com/srinipusuluri/crm_redact_pii_about) | [Live page](https://srinipusuluri.github.io/crm_redact_pii_about/) | Multimodal Detection App - Intelligent Video Surveillance & Privacy Protection |
-| 2025-10-09 | [creditcard_statement_analyzer](https://github.com/srinipusuluri/creditcard_statement_analyzer) | [Live page](https://srinipusuluri.github.io/creditcard_statement_analyzer/) | https://srinipusuluri.github.io/creditcardstatementanalyzer/ |
+| 2025-10-09 | [creditcard_statement_analyzer](https://github.com/srinipusuluri/creditcard_statement_analyzer) | [Live page](https://srinipusuluri.github.io/creditcard_statement_analyzer/) | Credit Card Statement Analyzer: a Streamlit app for analyzing card statements, with its development history. |
 | 2025-10-09 | [llm_models_cost_benifit_analysis](https://github.com/srinipusuluri/llm_models_cost_benifit_analysis) | [Live page](https://srinipusuluri.github.io/llm_models_cost_benifit_analysis/) | 🤖 LLM Models Cost-Benefit Analysis & Evaluation Framework: A comprehensive Python application for evaluating and benchmarking Large Language Models (LLMs) using LangChain, LangGraph, and LangFuse with a Streamlit UI. |
-| 2025-10-08 | [aiforall-qa-learning-portal](https://github.com/srinipusuluri/aiforall-qa-learning-portal) | [Live page](https://srinipusuluri.github.io/aiforall-qa-learning-portal/) | AI FOR ALL QA Learning Portal |
-| 2025-10-07 | [Ai_Agents_Road_Map](https://github.com/srinipusuluri/Ai_Agents_Road_Map) | [Live page](https://srinipusuluri.github.io/Ai_Agents_Road_Map/) | AI Agents Roadmap |
+| 2025-10-08 | [aiforall-qa-learning-portal](https://github.com/srinipusuluri/aiforall-qa-learning-portal) | [Live page](https://srinipusuluri.github.io/aiforall-qa-learning-portal/) | AI FOR ALL QA Learning Portal: an interactive site for learning QA with AI. |
+| 2025-10-07 | [Ai_Agents_Road_Map](https://github.com/srinipusuluri/Ai_Agents_Road_Map) | [Live page](https://srinipusuluri.github.io/Ai_Agents_Road_Map/) | AI Agents Roadmap: a single-page learning path for building AI agents. |
 | 2025-10-07 | [Ai_Algorithms_2025](https://github.com/srinipusuluri/Ai_Algorithms_2025) | [Live page](https://srinipusuluri.github.io/Ai_Algorithms_2025/) | A comprehensive, interactive web application showcasing AI algorithms organized by categories. This educational resource provides descriptions, use cases, and quick links to learning resources for each algorithm. |
 | 2025-10-07 | [airline_reservation_system](https://github.com/srinipusuluri/airline_reservation_system) | — | A comprehensive airline ticket reservation system built with Python and Streamlit. This application provides a complete booking experience for customers and a powerful admin panel for flight management. |
 | 2025-10-07 | [airline_reservation_system_mcp](https://github.com/srinipusuluri/airline_reservation_system_mcp) | — | An MCP (Model Context Protocol) server that provides tools for interacting with an airline reservation system through Claude/Cline. |
@@ -311,27 +315,27 @@ Newest first.
 | 2025-10-07 | [ml_model_viz_logistic_regression](https://github.com/srinipusuluri/ml_model_viz_logistic_regression) | — | Interactive Logistic Regression Trainer 🧠: An interactive web application built with Streamlit that demonstrates logistic regression using gradient descent on the Breast Cancer Wisconsin dataset. |
 | 2025-10-05 | [transformer_basics](https://github.com/srinipusuluri/transformer_basics) | [Live page](https://srinipusuluri.github.io/transformer_basics/) | Transforming Tokens: A Journey Through Transformer Models - 🌟 Example sentence |
 | 2025-10-05 | [transformer_token_journey](https://github.com/srinipusuluri/transformer_token_journey) | [Live page](https://srinipusuluri.github.io/transformer_token_journey/) | Visualizing Transformers: A Token Journey: This project combines an interactive Gradio application with an educational HTML page to demystify how Transformer models, like GPT variants, process tokens and make predictions. |
-| 2025-10-04 | [ai-for-all](https://github.com/srinipusuluri/ai-for-all) | [Live page](https://srinipusuluri.github.io/ai-for-all/) | AI For All Interactive Guide |
+| 2025-10-04 | [ai-for-all](https://github.com/srinipusuluri/ai-for-all) | [Live page](https://srinipusuluri.github.io/ai-for-all/) | AI For All: a single-page interactive guide that introduces AI concepts in plain language. |
 | 2025-10-04 | [aiforall](https://github.com/srinipusuluri/aiforall) | [Live page](https://srinipusuluri.github.io/aiforall/) | Welcome to AI For All, a one-stop interactive guide designed to make AI accessible to everyone. Whether you are a beginner or an advanced learner, this project helps you learn, build, and deploy AI projects step by step. |
 | 2025-10-03 | [burglar-alarm-system](https://github.com/srinipusuluri/burglar-alarm-system) | — | A sophisticated motion detection alarm system built with Python and OpenCV, featuring real-time webcam monitoring and video processing capabilities. |
 | 2025-10-03 | [Vibe-Agentic-CRM-Portfolio](https://github.com/srinipusuluri/Vibe-Agentic-CRM-Portfolio) | — | Welcome to my personal portfolio website showcasing my expertise in AI, Salesforce, and CRM architecture. This site highlights my professional background, projects, and community contributions. |
-| 2025-10-03 | [yolo_object_detect](https://github.com/srinipusuluri/yolo_object_detect) | — | 🔗 https://github.com/srinipusuluri/yoloobjectdetect.git |
+| 2025-10-03 | [yolo_object_detect](https://github.com/srinipusuluri/yolo_object_detect) | — | YOLO object detection with a motion-highlighting alarm system in Python. |
 | 2025-09-29 | [ai_search](https://github.com/srinipusuluri/ai_search) | — | Multi-Platform AI Search Bot: A web application built with NiceGUI to search across multiple platforms including YouTube, Google, GitHub, ArXiv, LinkedIn, Twitter/X, Reddit, Stack Overflow, Hugging Face, Medium, Quora, Kaggle, Coursera, Wikipedia, and... |
 | 2025-09-29 | [github_search](https://github.com/srinipusuluri/github_search) | — | GitHub Search Bot: A web application built with NiceGUI to search and display GitHub repositories using the GitHub API. |
 | 2025-09-28 | [arxiv-search](https://github.com/srinipusuluri/arxiv-search) | — | 🔎 ArXiv Research Bot: A simple AI-powered search engine for ArXiv papers, built with NiceGUI. I developed this project with the help of Cline AI Agent inside VS Code, which acted like a coding pair programmer. |
 | 2025-09-27 | [aiagents](https://github.com/srinipusuluri/aiagents) | — | A web application built with Gradio that evaluates customer service chat transcripts and provides ratings (Good, Bad, or Neutral) using OpenAI's GPT-3.5-turbo model. |
-| 2025-09-27 | [PUBLICATIONS](https://github.com/srinipusuluri/PUBLICATIONS) | — | PUBLICATIONS |
-| 2024-11-24 | [bhupen-SL-GenAI-course-4a](https://github.com/srinipusuluri/bhupen-SL-GenAI-course-4a) | — | bhupen SL GenAI course 4a |
-| 2024-11-22 | [bhpen-NIIT-Tredence-LLM](https://github.com/srinipusuluri/bhpen-NIIT-Tredence-LLM) | — | bhpen NIIT Tredence LLM |
-| 2024-11-22 | [bhpen-SP-DXC-genAI-LLM](https://github.com/srinipusuluri/bhpen-SP-DXC-genAI-LLM) | — | bhpen SP DXC genAI LLM |
-| 2024-11-22 | [bhupen-SL-GenAI-course-4](https://github.com/srinipusuluri/bhupen-SL-GenAI-course-4) | — | bhupen SL GenAI course 4 |
+| 2025-09-27 | [PUBLICATIONS](https://github.com/srinipusuluri/PUBLICATIONS) | — | Publications by Srini Pusuluri. Placeholder, see MY-PUBLICATIONS for current content. |
+| 2024-11-24 | [bhupen-SL-GenAI-course-4a](https://github.com/srinipusuluri/bhupen-SL-GenAI-course-4a) | — | Notebooks and session notes from a Generative AI course (batch 4a). |
+| 2024-11-22 | [bhpen-NIIT-Tredence-LLM](https://github.com/srinipusuluri/bhpen-NIIT-Tredence-LLM) | — | Notebooks, assignments and session notes from an LLM training program. |
+| 2024-11-22 | [bhpen-SP-DXC-genAI-LLM](https://github.com/srinipusuluri/bhpen-SP-DXC-genAI-LLM) | — | Notebooks from a Generative AI and LLM course, starting with core Python. |
+| 2024-11-22 | [bhupen-SL-GenAI-course-4](https://github.com/srinipusuluri/bhupen-SL-GenAI-course-4) | — | Notebooks and session notes from a Generative AI course (batch 4). |
 | 2024-11-17 | [treeofthoughts](https://github.com/srinipusuluri/treeofthoughts) | — | Official Repo of Tree of Thoughts (ToT): Official implementation for paper Tree of Thoughts: Deliberate Problem Solving with Large Language Models with code, prompts, model outputs. Also check its tweet thread in 1min. |
 | 2024-10-28 | [MY-PUBLICATIONS](https://github.com/srinipusuluri/MY-PUBLICATIONS) | — | 📘 100 CRM AI Use Cases: A comprehensive collection of 100 real-world CRM (Customer Relationship Management) AI use cases, authored by Srini Pusuluri (M.Tech, IIT Kharagpur) — Salesforce CRM & AI Architect, with 20+ years of IT experience and... |
-| 2024-10-26 | [AI-ML-Algorithms](https://github.com/srinipusuluri/AI-ML-Algorithms) | — | Bhupen class |
-| 2024-10-26 | [LLM-HANDSON1](https://github.com/srinipusuluri/LLM-HANDSON1) | — | LLM HANDSON1 |
-| 2024-10-26 | [LLM-HANDSON12](https://github.com/srinipusuluri/LLM-HANDSON12) | — | LLM HANDSON12 |
-| 2024-10-26 | [LLM-HANDSON3](https://github.com/srinipusuluri/LLM-HANDSON3) | — | LLM HANDSON3 |
-| 2024-05-24 | [pythonllm](https://github.com/srinipusuluri/pythonllm) | — | pythonllm |
+| 2024-10-26 | [AI-ML-Algorithms](https://github.com/srinipusuluri/AI-ML-Algorithms) | — | AI and ML algorithms class material. Placeholder, content coming soon. |
+| 2024-10-26 | [LLM-HANDSON1](https://github.com/srinipusuluri/LLM-HANDSON1) | — | Hands-on LLM course notebooks, starting with OpenAI API basics. |
+| 2024-10-26 | [LLM-HANDSON12](https://github.com/srinipusuluri/LLM-HANDSON12) | — | Hands-on Python and LLM course notebooks. |
+| 2024-10-26 | [LLM-HANDSON3](https://github.com/srinipusuluri/LLM-HANDSON3) | — | Advanced RAG notebooks on financial data: ChromaDB, query expansion, cross-encoder reranking and query adapters. |
+| 2024-05-24 | [pythonllm](https://github.com/srinipusuluri/pythonllm) | [Live page](https://srinipusuluri.github.io/pythonllm/) | Python-for-LLM practice scripts: control flow, pandas, Keras, PyTorch, linear regression and a simple chatbot. |
 
 ---
 
