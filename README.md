@@ -4,9 +4,9 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **235** public repositories
-- **223** with a live GitHub Pages site
-- Last updated: 2026-12-13
+- **249** public repositories
+- **232** with a live GitHub Pages site
+- Last updated: 2026-12-22
 
 ## Contents
 
@@ -15,10 +15,24 @@ An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce
 
 ## Recent repositories (last 3 months)
 
-Created since 2026-09-13, newest first.
+Created since 2026-09-22, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-21 | [quantum_ai_research_learning_hub](https://github.com/srinipusuluri/quantum_ai_research_learning_hub) | [Live page](https://srinipusuluri.github.io/quantum_ai_research_learning_hub/) | Quantum Computing & Quantum AI Research Map: A guided path from mathematics and physics to quantum algorithms, quantum machine learning, hands-on projects and PhD research. |
+| 2026-12-20 | [rag_code_dec20](https://github.com/srinipusuluri/rag_code_dec20) | [Live page](https://srinipusuluri.github.io/rag_code_dec20/) | Simple RAG for Customer Service: A small, readable retrieval-augmented generation demo in one Python file that answers from an FAQ knowledge base. |
+| 2026-12-20 | [llm_complete_20_chapter_field_guide](https://github.com/srinipusuluri/llm_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/llm_complete_20_chapter_field_guide/) | LLM Engineering Academy: A 20-chapter practical guide to language models, Transformers, training, prompting, RAG, agents, MCP, evaluation and security. |
+| 2026-12-19 | [rag_code_dec19](https://github.com/srinipusuluri/rag_code_dec19) | — | Simple RAG for Customer Support: Class code for a self-contained retrieval-augmented generation pipeline. |
+| 2026-12-19 | [aws_core_architect_lab](https://github.com/srinipusuluri/aws_core_architect_lab) | — | AWS Core Architect Lab. Content coming soon. |
+| 2026-12-17 | [quantum_tutor](https://github.com/srinipusuluri/quantum_tutor) | [Live page](https://srinipusuluri.github.io/quantum_tutor/) | Quantum Tutor, Zero to Quantum Hero: Learn, simulate and build, with quizzes and a quantum circuit playground. |
+| 2026-12-16 | [fintech_fde_lab](https://github.com/srinipusuluri/fintech_fde_lab) | — | FinTech FDE Lab: An applied AI engineering academy on building FinTech AI systems locally, with end-to-end use cases and MCP. |
+| 2026-12-16 | [nemotron_decision_intelligence_lab](https://github.com/srinipusuluri/nemotron_decision_intelligence_lab) | [Live page](https://srinipusuluri.github.io/nemotron_decision_intelligence_lab/) | Nemotron Decision Intelligence Lab: Giving AI agents a decision layer, with architecture, step-by-step setup, code and use cases. |
+| 2026-12-15 | [ai_world_learning_hub](https://github.com/srinipusuluri/ai_world_learning_hub) | [Live page](https://srinipusuluri.github.io/ai_world_learning_hub/) | AI World Learning Hub: A landing site for Srini's AI learning resources. |
+| 2026-12-15 | [agentic-ai-lab](https://github.com/srinipusuluri/agentic-ai-lab) | [Live page](https://srinipusuluri.github.io/agentic-ai-lab/) | Agentic AI Lab: Ten small AI agents on synthetic data in one tiny framework, with visible tool calls, approvals, guardrails and evals. |
+| 2026-12-15 | [ai_agents_projects_classroom](https://github.com/srinipusuluri/ai_agents_projects_classroom) | — | AI Agents Projects Classroom. Content coming soon. |
+| 2026-12-14 | [mcp_engineering_academy_20_chapters](https://github.com/srinipusuluri/mcp_engineering_academy_20_chapters) | [Live page](https://srinipusuluri.github.io/mcp_engineering_academy_20_chapters/) | MCP Architecture & Engineering Academy: A 20-chapter course on the Model Context Protocol, including local, remote and hosted servers. |
+| 2026-12-14 | [rag_complete_20_chapter_field_guide](https://github.com/srinipusuluri/rag_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/rag_complete_20_chapter_field_guide/) | RAG: A complete 20-chapter field guide to retrieval-augmented generation. |
+| 2026-12-14 | [ai_rag_use_case_lab](https://github.com/srinipusuluri/ai_rag_use_case_lab) | — | Simple RAG Lab: Ask questions about your own documents with a locally run model, see every step, tune the settings and measure answer quality. |
 | 2026-12-13 | [google_adk_learning_academy](https://github.com/srinipusuluri/google_adk_learning_academy) | [Live page](https://srinipusuluri.github.io/google_adk_learning_academy/) | Google ADK Academy: a zero-to-production portal for building AI agents and shipping them on Google Cloud. |
 | 2026-12-12 | [fde_projects](https://github.com/srinipusuluri/fde_projects) | [Live page](https://srinipusuluri.github.io/fde_projects/) | Forward Deployed Engineer (FDE) projects. Content coming soon. |
 | 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | [Live page](https://srinipusuluri.github.io/python_ebook/) | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
@@ -93,7 +107,6 @@ Created since 2026-09-13, newest first.
 | 2026-11-05 | [ai2026nov-portal](https://github.com/srinipusuluri/ai2026nov-portal) | [Live page](https://srinipusuluri.github.io/ai2026nov-portal/) | AI Mastery — End-to-End Learning Portal: End-to-end AI Master Learning Portal: in-depth lessons on AI, ML, deep learning, LLMs, RAG, agents, MCP, governance, evaluation and MLOps. |
 | 2026-10-15 | [100agents](https://github.com/srinipusuluri/100agents) | [Live page](https://srinipusuluri.github.io/100agents/) | 100 AI Agents |
 | 2026-10-10 | [quantum-basics](https://github.com/srinipusuluri/quantum-basics) | [Live page](https://srinipusuluri.github.io/quantum-basics/) | Quantum ML Lab \| Explore • Build • Collaborate - Quantum Machine LearningExplore. Build. Benchmark. |
-| 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | — | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
 
 ## All repositories
 
@@ -101,6 +114,20 @@ Newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-21 | [quantum_ai_research_learning_hub](https://github.com/srinipusuluri/quantum_ai_research_learning_hub) | [Live page](https://srinipusuluri.github.io/quantum_ai_research_learning_hub/) | Quantum Computing & Quantum AI Research Map: A guided path from mathematics and physics to quantum algorithms, quantum machine learning, hands-on projects and PhD research. |
+| 2026-12-20 | [rag_code_dec20](https://github.com/srinipusuluri/rag_code_dec20) | [Live page](https://srinipusuluri.github.io/rag_code_dec20/) | Simple RAG for Customer Service: A small, readable retrieval-augmented generation demo in one Python file that answers from an FAQ knowledge base. |
+| 2026-12-20 | [llm_complete_20_chapter_field_guide](https://github.com/srinipusuluri/llm_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/llm_complete_20_chapter_field_guide/) | LLM Engineering Academy: A 20-chapter practical guide to language models, Transformers, training, prompting, RAG, agents, MCP, evaluation and security. |
+| 2026-12-19 | [rag_code_dec19](https://github.com/srinipusuluri/rag_code_dec19) | — | Simple RAG for Customer Support: Class code for a self-contained retrieval-augmented generation pipeline. |
+| 2026-12-19 | [aws_core_architect_lab](https://github.com/srinipusuluri/aws_core_architect_lab) | — | AWS Core Architect Lab. Content coming soon. |
+| 2026-12-17 | [quantum_tutor](https://github.com/srinipusuluri/quantum_tutor) | [Live page](https://srinipusuluri.github.io/quantum_tutor/) | Quantum Tutor, Zero to Quantum Hero: Learn, simulate and build, with quizzes and a quantum circuit playground. |
+| 2026-12-16 | [fintech_fde_lab](https://github.com/srinipusuluri/fintech_fde_lab) | — | FinTech FDE Lab: An applied AI engineering academy on building FinTech AI systems locally, with end-to-end use cases and MCP. |
+| 2026-12-16 | [nemotron_decision_intelligence_lab](https://github.com/srinipusuluri/nemotron_decision_intelligence_lab) | [Live page](https://srinipusuluri.github.io/nemotron_decision_intelligence_lab/) | Nemotron Decision Intelligence Lab: Giving AI agents a decision layer, with architecture, step-by-step setup, code and use cases. |
+| 2026-12-15 | [ai_world_learning_hub](https://github.com/srinipusuluri/ai_world_learning_hub) | [Live page](https://srinipusuluri.github.io/ai_world_learning_hub/) | AI World Learning Hub: A landing site for Srini's AI learning resources. |
+| 2026-12-15 | [agentic-ai-lab](https://github.com/srinipusuluri/agentic-ai-lab) | [Live page](https://srinipusuluri.github.io/agentic-ai-lab/) | Agentic AI Lab: Ten small AI agents on synthetic data in one tiny framework, with visible tool calls, approvals, guardrails and evals. |
+| 2026-12-15 | [ai_agents_projects_classroom](https://github.com/srinipusuluri/ai_agents_projects_classroom) | — | AI Agents Projects Classroom. Content coming soon. |
+| 2026-12-14 | [mcp_engineering_academy_20_chapters](https://github.com/srinipusuluri/mcp_engineering_academy_20_chapters) | [Live page](https://srinipusuluri.github.io/mcp_engineering_academy_20_chapters/) | MCP Architecture & Engineering Academy: A 20-chapter course on the Model Context Protocol, including local, remote and hosted servers. |
+| 2026-12-14 | [rag_complete_20_chapter_field_guide](https://github.com/srinipusuluri/rag_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/rag_complete_20_chapter_field_guide/) | RAG: A complete 20-chapter field guide to retrieval-augmented generation. |
+| 2026-12-14 | [ai_rag_use_case_lab](https://github.com/srinipusuluri/ai_rag_use_case_lab) | — | Simple RAG Lab: Ask questions about your own documents with a locally run model, see every step, tune the settings and measure answer quality. |
 | 2026-12-13 | [google_adk_learning_academy](https://github.com/srinipusuluri/google_adk_learning_academy) | [Live page](https://srinipusuluri.github.io/google_adk_learning_academy/) | Google ADK Academy: a zero-to-production portal for building AI agents and shipping them on Google Cloud. |
 | 2026-12-12 | [fde_projects](https://github.com/srinipusuluri/fde_projects) | [Live page](https://srinipusuluri.github.io/fde_projects/) | Forward Deployed Engineer (FDE) projects. Content coming soon. |
 | 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | [Live page](https://srinipusuluri.github.io/python_ebook/) | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
