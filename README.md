@@ -4,30 +4,30 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **256** public repositories
-- **236** with a live GitHub Pages site
+- **258** public repositories
+- **238** with a live GitHub Pages site
 - Last updated: 2026-12-23
 
 ## Contents
 
 - [Recent repositories (last 3 months)](#recent-repositories-last-3-months)
 - [All repositories by category](#all-repositories-by-category)
-  - [Quantum (6)](#quantum-6)
-  - [Python (15)](#python-15)
+  - [Quantum (7)](#quantum-7)
+  - [Python (19)](#python-19)
   - [TypeScript (7)](#typescript-7)
-  - [LLM & Generative AI (28)](#llm--generative-ai-28)
-  - [AI Agents (21)](#ai-agents-21)
-  - [RAG (9)](#rag-9)
-  - [MCP (4)](#mcp-4)
-  - [Claude (19)](#claude-19)
-  - [Machine Learning & Deep Learning (14)](#machine-learning--deep-learning-14)
-  - [Salesforce (32)](#salesforce-32)
-  - [AI Learning Portals & Hubs (19)](#ai-learning-portals--hubs-19)
+  - [LLM & Generative AI (35)](#llm--generative-ai-35)
+  - [AI Agents (36)](#ai-agents-36)
+  - [RAG (14)](#rag-14)
+  - [MCP (7)](#mcp-7)
+  - [Claude (24)](#claude-24)
+  - [Machine Learning & Deep Learning (20)](#machine-learning--deep-learning-20)
+  - [Salesforce (34)](#salesforce-34)
+  - [AI Learning Portals & Hubs (38)](#ai-learning-portals--hubs-38)
   - [Enterprise AI Architecture & FDE (15)](#enterprise-ai-architecture--fde-15)
-  - [Interview, Certification & Careers (12)](#interview-certification--careers-12)
+  - [Interview, Certification & Careers (29)](#interview-certification--careers-29)
   - [AI Use Cases by Industry (33)](#ai-use-cases-by-industry-33)
-  - [Cloud & Data (5)](#cloud--data-5)
-  - [AI Security (2)](#ai-security-2)
+  - [Cloud & Data (10)](#cloud--data-10)
+  - [AI Security (5)](#ai-security-5)
   - [AI Apps & Demos (13)](#ai-apps--demos-13)
   - [Other (2)](#other-2)
 
@@ -37,10 +37,12 @@ Created since 2026-09-23, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-23 | [rag_lab_dec23](https://github.com/srinipusuluri/rag_lab_dec23) | — | RAG Lab: A local workbench for seeing how each RAG choice (document parser, chunking, retrieval method, embedding model, LLM and sampling settings) changes the answer, running fully offline by default. |
+| 2026-12-23 | [quantum_course_interactive](https://github.com/srinipusuluri/quantum_course_interactive) | [Live page](https://srinipusuluri.github.io/quantum_course_interactive/) | QuantumPath: Quantum Computing, QML & Quantum Finance: A 20-chapter interactive course portal from quantum foundations to quantum machine learning and fintech, with in-browser Python labs. |
 | 2026-12-22 | [aiworld_llm_gateway](https://github.com/srinipusuluri/aiworld_llm_gateway) | — | LLM Gateway: One OpenAI-compatible endpoint in front of many LLM providers, with authentication, guardrails, routing and fallback, caching, quotas, cost analytics, evals and an admin console, plus 70 runnable use cases. |
 | 2026-12-22 | [llm_course_interactive](https://github.com/srinipusuluri/llm_course_interactive) | [Live page](https://srinipusuluri.github.io/llm_course_interactive/) | MLPath: ML, Deep Learning & LLMs, Zero to Practice: A 61-lesson course portal on machine learning, deep learning, LLMs, LangChain/LangGraph/LangSmith and Claude Code, with in-browser Python labs. |
 | 2026-12-22 | [rag_course_interactive](https://github.com/srinipusuluri/rag_course_interactive) | [Live page](https://srinipusuluri.github.io/rag_course_interactive/) | RAGPath: RAG, The Complete 20-Chapter Field Guide: An interactive course portal with lab and demo code for every chapter and in-browser Python labs. |
-| 2026-12-22 | [typescript_course_interactive](https://github.com/srinipusuluri/typescript_course_interactive) | — | TSPath: TypeScript Zero to Practice: An interactive course portal with lessons and TypeScript lab code for each lecture. |
+| 2026-12-22 | [typescript_course_interactive](https://github.com/srinipusuluri/typescript_course_interactive) | [Live page](https://srinipusuluri.github.io/typescript_course_interactive/) | TSPath: TypeScript Zero to Practice: An interactive course portal with lessons and TypeScript lab code for each lecture. |
 | 2026-12-22 | [python_course_interactive](https://github.com/srinipusuluri/python_course_interactive) | [Live page](https://srinipusuluri.github.io/python_course_interactive/) | PyPath, the full Python series: Three courses (Basics, Advanced, AI Projects) with 203 lectures, 600 lab exercises and an interactive course portal. |
 | 2026-12-22 | [python_course_work](https://github.com/srinipusuluri/python_course_work) | [Live page](https://srinipusuluri.github.io/python_course_work/) | PyPath course workspace: The working copy of the full Python series (Basics, Advanced, AI Projects) that python_course_interactive is built from. |
 | 2026-12-22 | [python_course_repo](https://github.com/srinipusuluri/python_course_repo) | — | Python Course Code: Lab sheets, starter files, solutions and narration scripts for 200 lectures of the three-course Python series. |
@@ -135,12 +137,13 @@ Created since 2026-09-23, newest first.
 
 ## All repositories by category
 
-Grouped by topic, newest first in each group.
+Grouped by topic, newest first in each group. A repo can appear in more than one group.
 
-### Quantum (6)
+### Quantum (7)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-23 | [quantum_course_interactive](https://github.com/srinipusuluri/quantum_course_interactive) | [Live page](https://srinipusuluri.github.io/quantum_course_interactive/) | QuantumPath: Quantum Computing, QML & Quantum Finance: A 20-chapter interactive course portal from quantum foundations to quantum machine learning and fintech, with in-browser Python labs. |
 | 2026-12-21 | [quantum_ai_research_learning_hub](https://github.com/srinipusuluri/quantum_ai_research_learning_hub) | [Live page](https://srinipusuluri.github.io/quantum_ai_research_learning_hub/) | Quantum Computing & Quantum AI Research Map: A guided path from mathematics and physics to quantum algorithms, quantum machine learning, hands-on projects and PhD research. |
 | 2026-12-17 | [quantum_tutor](https://github.com/srinipusuluri/quantum_tutor) | [Live page](https://srinipusuluri.github.io/quantum_tutor/) | Quantum Tutor, Zero to Quantum Hero: Learn, simulate and build, with quizzes and a quantum circuit playground. |
 | 2026-12-11 | [quantum_cybersecurity_academy](https://github.com/srinipusuluri/quantum_cybersecurity_academy) | [Live page](https://srinipusuluri.github.io/quantum_cybersecurity_academy/) | Quantum & Cybersecurity Academy: A high-school-to-expert roadmap to build the next generation of cyber and quantum thinkers. |
@@ -148,7 +151,7 @@ Grouped by topic, newest first in each group.
 | 2026-10-10 | [quantum-basics](https://github.com/srinipusuluri/quantum-basics) | [Live page](https://srinipusuluri.github.io/quantum-basics/) | Quantum ML Lab \| Explore • Build • Collaborate - Quantum Machine LearningExplore. Build. Benchmark. |
 | 2026-06-13 | [ai-evolution](https://github.com/srinipusuluri/ai-evolution) | [Live page](https://srinipusuluri.github.io/ai-evolution/) | Quantum Transformer Research OS |
 
-### Python (15)
+### Python (19)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
@@ -157,6 +160,7 @@ Grouped by topic, newest first in each group.
 | 2026-12-22 | [python_course_repo](https://github.com/srinipusuluri/python_course_repo) | — | Python Course Code: Lab sheets, starter files, solutions and narration scripts for 200 lectures of the three-course Python series. |
 | 2026-12-12 | [python_ebook](https://github.com/srinipusuluri/python_ebook) | [Live page](https://srinipusuluri.github.io/python_ebook/) | Python Masterclass: code for the 38-lesson e-book, from Python foundations to data engineering, machine learning, LLM apps, RAG, MCP and AI agents. |
 | 2026-12-09 | [python_live_tutor](https://github.com/srinipusuluri/python_live_tutor) | [Live page](https://srinipusuluri.github.io/python_live_tutor/) | Python Zero-to-Practice: An interactive Python classroom. |
+| 2026-12-09 | [ml_dl_llm_in_python_classroom](https://github.com/srinipusuluri/ml_dl_llm_in_python_classroom) | [Live page](https://srinipusuluri.github.io/ml_dl_llm_in_python_classroom/) | Machine Learning to LLMs — Zero-to-Practice: An interactive classroom on machine learning, deep learning and LLMs in Python. |
 | 2026-12-08 | [ai-python-projects-basics](https://github.com/srinipusuluri/ai-python-projects-basics) | [Live page](https://srinipusuluri.github.io/ai-python-projects-basics/) | AI Sunday Python Basics Project Portal: 25 beginner Python projects with code you can run in your browser. |
 | 2026-12-06 | [python_playground](https://github.com/srinipusuluri/python_playground) | [Live page](https://srinipusuluri.github.io/python_playground/) | Python Playground: Learn Python by running real code in your browser, with a step-through visualizer, drawing, charts and self-checking challenges. |
 | 2026-12-03 | [PyMaster](https://github.com/srinipusuluri/PyMaster) | [Live page](https://srinipusuluri.github.io/PyMaster/) | Python Interview Studio: 360 Python interview questions across nine categories and four difficulty levels, plus a scored mixed quiz. |
@@ -166,13 +170,16 @@ Grouped by topic, newest first in each group.
 | 2025-10-12 | [ios_pytutor](https://github.com/srinipusuluri/ios_pytutor) | [Live page](https://srinipusuluri.github.io/ios_pytutor/) | Privacy Policy - Brainer - Privacy Policy for Brainer |
 | 2025-10-07 | [airline_reservation_system](https://github.com/srinipusuluri/airline_reservation_system) | [Live page](https://srinipusuluri.github.io/airline_reservation_system/) | A comprehensive airline ticket reservation system built with Python and Streamlit. This application provides a complete booking experience for customers and a powerful admin panel for flight management. |
 | 2025-10-03 | [burglar-alarm-system](https://github.com/srinipusuluri/burglar-alarm-system) | [Live page](https://srinipusuluri.github.io/burglar-alarm-system/) | A sophisticated motion detection alarm system built with Python and OpenCV, featuring real-time webcam monitoring and video processing capabilities. |
+| 2025-10-03 | [yolo_object_detect](https://github.com/srinipusuluri/yolo_object_detect) | [Live page](https://srinipusuluri.github.io/yolo_object_detect/) | YOLO object detection with a motion-highlighting alarm system in Python. |
+| 2024-11-22 | [bhpen-SP-DXC-genAI-LLM](https://github.com/srinipusuluri/bhpen-SP-DXC-genAI-LLM) | — | Notebooks from a Generative AI and LLM course, starting with core Python. |
+| 2024-10-26 | [LLM-HANDSON12](https://github.com/srinipusuluri/LLM-HANDSON12) | — | Hands-on Python and LLM course notebooks. |
 | 2024-05-24 | [pythonllm](https://github.com/srinipusuluri/pythonllm) | [Live page](https://srinipusuluri.github.io/pythonllm/) | Python-for-LLM practice scripts: control flow, pandas, Keras, PyTorch, linear regression and a simple chatbot. |
 
 ### TypeScript (7)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
-| 2026-12-22 | [typescript_course_interactive](https://github.com/srinipusuluri/typescript_course_interactive) | — | TSPath: TypeScript Zero to Practice: An interactive course portal with lessons and TypeScript lab code for each lecture. |
+| 2026-12-22 | [typescript_course_interactive](https://github.com/srinipusuluri/typescript_course_interactive) | [Live page](https://srinipusuluri.github.io/typescript_course_interactive/) | TSPath: TypeScript Zero to Practice: An interactive course portal with lessons and TypeScript lab code for each lecture. |
 | 2026-12-09 | [typescript_live_tutor](https://github.com/srinipusuluri/typescript_live_tutor) | [Live page](https://srinipusuluri.github.io/typescript_live_tutor/) | TypeScript Zero-to-Practice: An interactive TypeScript classroom. |
 | 2026-12-08 | [ai-typescript-projects-basics](https://github.com/srinipusuluri/ai-typescript-projects-basics) | [Live page](https://srinipusuluri.github.io/ai-typescript-projects-basics/) | AI Sunday TypeScript Basics Project Portal: 25 hands-on TypeScript projects with code you can edit, compile and run in your browser. |
 | 2026-12-07 | [TypeScript_Notebook](https://github.com/srinipusuluri/TypeScript_Notebook) | [Live page](https://srinipusuluri.github.io/TypeScript_Notebook/) | TypeScript Notebook. |
@@ -180,7 +187,7 @@ Grouped by topic, newest first in each group.
 | 2026-12-01 | [Tslearn](https://github.com/srinipusuluri/Tslearn) | [Live page](https://srinipusuluri.github.io/Tslearn/) | Tslearn: A hands-on, single-page TypeScript learning resource. |
 | 2026-11-29 | [typescript2027](https://github.com/srinipusuluri/typescript2027) | [Live page](https://srinipusuluri.github.io/typescript2027/) | TypeScript 2027: A friendly single-page TypeScript course with 11 modules, 53 lessons and 36 quiz questions, every example type-checked and run. |
 
-### LLM & Generative AI (28)
+### LLM & Generative AI (35)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
@@ -192,15 +199,21 @@ Grouped by topic, newest first in each group.
 | 2026-12-08 | [llm_gateway_architect_portal](https://github.com/srinipusuluri/llm_gateway_architect_portal) | [Live page](https://srinipusuluri.github.io/llm_gateway_architect_portal/) | LLM Gateway Architect: An interactive portal on LLM gateway architecture, capabilities, routing, governance, observability and a hands-on roadmap. |
 | 2026-12-08 | [ai-ml-llm-projects-basics](https://github.com/srinipusuluri/ai-ml-llm-projects-basics) | [Live page](https://srinipusuluri.github.io/ai-ml-llm-projects-basics/) | 25 Beginner AI Projects: The AI Sunday beginner lab, with five small Python projects each in machine learning, neural networks, deep learning, NLP and LLMs. |
 | 2026-12-06 | [llm_playground](https://github.com/srinipusuluri/llm_playground) | [Live page](https://srinipusuluri.github.io/llm_playground/) | LLM Playground (LLM Visualizer): An interactive visualization of a real tiny Transformer: tokens, embeddings, attention, next-word prediction and sampling. |
+| 2026-11-30 | [ai_field_guide_llm_rag_mcp](https://github.com/srinipusuluri/ai_field_guide_llm_rag_mcp) | [Live page](https://srinipusuluri.github.io/ai_field_guide_llm_rag_mcp/) | AI Field Guide: LLM, RAG and MCP. |
 | 2026-11-28 | [llmgateway2027](https://github.com/srinipusuluri/llmgateway2027) | [Live page](https://srinipusuluri.github.io/llmgateway2027/) | LLM Gateways 2027: The LLM gateway topic of the AI Field Guide 2027. |
 | 2026-11-28 | [langchain2027](https://github.com/srinipusuluri/langchain2027) | [Live page](https://srinipusuluri.github.io/langchain2027/) | LangChain & LangGraph 2027: The LangChain and LangGraph topic of the AI Field Guide 2027. |
 | 2026-11-28 | [llm2027](https://github.com/srinipusuluri/llm2027) | [Live page](https://srinipusuluri.github.io/llm2027/) | LLMs 2027: Everything about large language models, a topic of the AI Field Guide 2027. |
 | 2026-11-19 | [ai_ml_dl_llm_class](https://github.com/srinipusuluri/ai_ml_dl_llm_class) | [Live page](https://srinipusuluri.github.io/ai_ml_dl_llm_class/) | AI · ML · DL · LLM Class: An interactive classroom toolkit that teaches how machines learn, from a straight line to the idea behind ChatGPT and Claude, aimed at high-school students. |
+| 2026-11-11 | [mcp-gateway](https://github.com/srinipusuluri/mcp-gateway) | [Live page](https://srinipusuluri.github.io/mcp-gateway/) | MCP Gateway: Salesforce Code Mode for Claude: Claude writes one TypeScript program instead of making dozens of tool calls, and it runs in an isolated sandbox with no network and no secrets. |
+| 2026-06-13 | [ai-evolution](https://github.com/srinipusuluri/ai-evolution) | [Live page](https://srinipusuluri.github.io/ai-evolution/) | Quantum Transformer Research OS |
 | 2026-03-10 | [llm_evals](https://github.com/srinipusuluri/llm_evals) | [Live page](https://srinipusuluri.github.io/llm_evals/) | LLM Evaluations Framework: A comprehensive evaluation framework for assessing AI model capabilities and safety across multiple dimensions. |
 | 2026-03-05 | [langsuite](https://github.com/srinipusuluri/langsuite) | [Live page](https://srinipusuluri.github.io/langsuite/) | 🤖 LangChain Chat Assistant: A comprehensive Streamlit application demonstrating the integration of LangChain, LangGraph, and LangSmith for building intelligent chat applications. |
 | 2026-02-23 | [mistralobserve](https://github.com/srinipusuluri/mistralobserve) | [Live page](https://srinipusuluri.github.io/mistralobserve/) | Mistral 7B Local Chat with Security Testing: A comprehensive Streamlit application for local LLM chat with advanced security testing capabilities and OpenAI validation. |
 | 2026-02-12 | [llmops](https://github.com/srinipusuluri/llmops) | [Live page](https://srinipusuluri.github.io/llmops/) | A comprehensive web-based learning platform for mastering AI observability and LLMOps practices. |
+| 2025-11-02 | [genai-nvidia](https://github.com/srinipusuluri/genai-nvidia) | [Live page](https://srinipusuluri.github.io/genai-nvidia/) | NVIDIA Generative AI LLM Certification Study Guide: A comprehensive, interactive web application designed to help you prepare for the NVIDIA-Certified Associate: Generative AI LLM Professional certification exam. |
 | 2025-10-23 | [llm-finetunew-steps](https://github.com/srinipusuluri/llm-finetunew-steps) | [Live page](https://srinipusuluri.github.io/llm-finetunew-steps/) | AI agent learning hub and sample apps for working with LLM agents. |
+| 2025-10-22 | [ai-research-papers](https://github.com/srinipusuluri/ai-research-papers) | [Live page](https://srinipusuluri.github.io/ai-research-papers/) | AI / ML / LLM / RAG — arXiv Research Assistant: A beautiful, lightweight Streamlit app that lists recent AI/ML/LLM/RAG papers from arXiv, enriches them with Semantic Scholar citation counts, and shows clean summaries (abstract-based by default, optional... |
+| 2025-10-21 | [AI_FOR_ALL_Agentic_AI_Hub](https://github.com/srinipusuluri/AI_FOR_ALL_Agentic_AI_Hub) | [Live page](https://srinipusuluri.github.io/AI_FOR_ALL_Agentic_AI_Hub/) | AI/ML/LLM Comprehensive Framework Guide |
 | 2025-10-09 | [llm_models_cost_benifit_analysis](https://github.com/srinipusuluri/llm_models_cost_benifit_analysis) | [Live page](https://srinipusuluri.github.io/llm_models_cost_benifit_analysis/) | 🤖 LLM Models Cost-Benefit Analysis & Evaluation Framework: A comprehensive Python application for evaluating and benchmarking Large Language Models (LLMs) using LangChain, LangGraph, and LangFuse with a Streamlit UI. |
 | 2025-10-05 | [transformer_basics](https://github.com/srinipusuluri/transformer_basics) | [Live page](https://srinipusuluri.github.io/transformer_basics/) | Transforming Tokens: A Journey Through Transformer Models - 🌟 Example sentence |
 | 2025-10-05 | [transformer_token_journey](https://github.com/srinipusuluri/transformer_token_journey) | [Live page](https://srinipusuluri.github.io/transformer_token_journey/) | Visualizing Transformers: A Token Journey: This project combines an interactive Gradio application with an educational HTML page to demystify how Transformer models, like GPT variants, process tokens and make predictions. |
@@ -212,8 +225,9 @@ Grouped by topic, newest first in each group.
 | 2024-10-26 | [LLM-HANDSON1](https://github.com/srinipusuluri/LLM-HANDSON1) | — | Hands-on LLM course notebooks, starting with OpenAI API basics. |
 | 2024-10-26 | [LLM-HANDSON12](https://github.com/srinipusuluri/LLM-HANDSON12) | — | Hands-on Python and LLM course notebooks. |
 | 2024-10-26 | [LLM-HANDSON3](https://github.com/srinipusuluri/LLM-HANDSON3) | — | Advanced RAG notebooks on financial data: ChromaDB, query expansion, cross-encoder reranking and query adapters. |
+| 2024-05-24 | [pythonllm](https://github.com/srinipusuluri/pythonllm) | [Live page](https://srinipusuluri.github.io/pythonllm/) | Python-for-LLM practice scripts: control flow, pandas, Keras, PyTorch, linear regression and a simple chatbot. |
 
-### AI Agents (21)
+### AI Agents (36)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
@@ -223,15 +237,30 @@ Grouped by topic, newest first in each group.
 | 2026-12-13 | [google_adk_learning_academy](https://github.com/srinipusuluri/google_adk_learning_academy) | [Live page](https://srinipusuluri.github.io/google_adk_learning_academy/) | Google ADK Academy: a zero-to-production portal for building AI agents and shipping them on Google Cloud. |
 | 2026-12-11 | [ai_agent_security_academy](https://github.com/srinipusuluri/ai_agent_security_academy) | [Live page](https://srinipusuluri.github.io/ai_agent_security_academy/) | AI Agent Security Academy: A free learning portal for securing AI agents: OWASP Agentic Top 10 threats, MCP and A2A security, RAG and tool controls, a 24-week roadmap, 18 hands-on labs, certification paths and a quiz. |
 | 2026-12-02 | [ai_agent_builder_interview_qa](https://github.com/srinipusuluri/ai_agent_builder_interview_qa) | [Live page](https://srinipusuluri.github.io/ai_agent_builder_interview_qa/) | AI Agent Builder Interview Mastery: Interview questions and answers for AI agent builders. |
+| 2026-11-30 | [srini-ai-architect-portfolio](https://github.com/srinipusuluri/srini-ai-architect-portfolio) | [Live page](https://srinipusuluri.github.io/srini-ai-architect-portfolio/) | Portfolio of Salesforce architecture, Agentic AI, RAG, MCP and hands-on learning projects. |
 | 2026-11-30 | [google_adk_agent_builder](https://github.com/srinipusuluri/google_adk_agent_builder) | [Live page](https://srinipusuluri.github.io/google_adk_agent_builder/) | Google ADK Agent Builder Academy. |
 | 2026-11-26 | [agents_simplified](https://github.com/srinipusuluri/agents_simplified) | [Live page](https://srinipusuluri.github.io/agents_simplified/) | Agents Simplified: How to build different AI agents at a production-ready level, in a simplified way. Ten picture-packed PDF guides for builders, architects and business leaders. |
+| 2026-11-24 | [sfdc_agentforce_sitehelper](https://github.com/srinipusuluri/sfdc_agentforce_sitehelper) | [Live page](https://srinipusuluri.github.io/sfdc_agentforce_sitehelper/) | Agentforce Site Helper: An end-to-end Salesforce Agentforce build, with agents for self-service and human handoff and the Slack alerts around them. |
 | 2026-11-18 | [ai_agent_market_intelligence](https://github.com/srinipusuluri/ai_agent_market_intelligence) | [Live page](https://srinipusuluri.github.io/ai_agent_market_intelligence/) | Agent Atlas, AI Agent Technology Market Intelligence: An interactive single-page directory of the frontier model, agent and infrastructure companies building the AI agent ecosystem. |
 | 2026-10-15 | [100agents](https://github.com/srinipusuluri/100agents) | [Live page](https://srinipusuluri.github.io/100agents/) | 100 AI Agents |
+| 2026-08-29 | [enterprise_ai_architect](https://github.com/srinipusuluri/enterprise_ai_architect) | [Live page](https://srinipusuluri.github.io/enterprise_ai_architect/) | 12-week execution plan to become an Enterprise AI & Agentic Systems Architect: Claude, MCP, multi-agent orchestration, RAG/GraphRAG, cloud, security and evals. |
 | 2026-08-14 | [AWS-Agent-Deploy-Methods](https://github.com/srinipusuluri/AWS-Agent-Deploy-Methods) | [Live page](https://srinipusuluri.github.io/AWS-Agent-Deploy-Methods/) | AWS AI Agent Deployment Atlas — QR Edition - Ship your AI agent on AWS.Twelve ways, one map, real code. |
+| 2026-06-24 | [salesforce_claude_agents](https://github.com/srinipusuluri/salesforce_claude_agents) | [Live page](https://srinipusuluri.github.io/salesforce_claude_agents/) | Salesforce Claude Code Multi-Agent System: A production-ready Claude Code setup for Salesforce CoEs, SIs, and Architects — 4 AI agent streams covering the full org lifecycle: security analysis, reverse engineering, PR review, and new development. |
 | 2026-06-08 | [ai_agent_architecture_7layers](https://github.com/srinipusuluri/ai_agent_architecture_7layers) | [Live page](https://srinipusuluri.github.io/ai_agent_architecture_7layers/) | AI Agent Platform Architecture Masterclass |
+| 2026-05-28 | [claude-zero-to-hero](https://github.com/srinipusuluri/claude-zero-to-hero) | [Live page](https://srinipusuluri.github.io/claude-zero-to-hero/) | 🌐 Live Portal • 📚 Learn • ⌨️ Commands • 💡 Agent Ideas • 🎓 Certification |
+| 2026-05-25 | [cpq-data-sync-agent](https://github.com/srinipusuluri/cpq-data-sync-agent) | [Live page](https://srinipusuluri.github.io/cpq-data-sync-agent/) | A Claude Code plugin that synchronizes Salesforce CPQ metadata and record data between sandbox environments — with hardcoded ID detection, dependency-aware upsert, and full audit logging. |
+| 2026-05-22 | [claude-email-agent](https://github.com/srinipusuluri/claude-email-agent) | [Live page](https://srinipusuluri.github.io/claude-email-agent/) | Enterprise Agent: Gmail → Slack → Google Calendar: Status: Working Stack: Python 3.11+ · Gmail API · Slack SDK · Google Calendar API · GCP OAuth 2.0 Author: Built with Claude Code |
+| 2026-05-20 | [claude-agentic-frameworks](https://github.com/srinipusuluri/claude-agentic-frameworks) | [Live page](https://srinipusuluri.github.io/claude-agentic-frameworks/) | 🤖 Claude Agentic Frameworks — Visual Guide: An interactive, single-page visual reference covering every major Claude AI agentic pattern — with flow diagrams, trace examples, variant breakdowns, and a side-by-side comparison table. |
+| 2026-05-20 | [crm-claude-agentic-patterns](https://github.com/srinipusuluri/crm-claude-agentic-patterns) | [Live page](https://srinipusuluri.github.io/crm-claude-agentic-patterns/) | A visual, interactive guide mapping Claude AI agentic patterns to real-world CRM workflows — with use cases, implementation flows, and integration targets. |
+| 2026-05-16 | [sfdc-admin-assist-claude-agent](https://github.com/srinipusuluri/sfdc-admin-assist-claude-agent) | [Live page](https://srinipusuluri.github.io/sfdc-admin-assist-claude-agent/) | Salesforce Virtual Admin Assistant: A natural-language Salesforce admin tool powered by Claude Haiku and the Model Context Protocol (MCP). Ask plain-English questions or give instructions — the AI issues the right Salesforce API calls and returns readable... |
 | 2026-03-11 | [7layersai](https://github.com/srinipusuluri/7layersai) | [Live page](https://srinipusuluri.github.io/7layersai/) | 7-Layer Agentic AI Architecture: Enterprise AI Systems Design - Modern OSI Stack for AI Agents |
+| 2026-03-09 | [sfdc-crm-agents](https://github.com/srinipusuluri/sfdc-crm-agents) | [Live page](https://srinipusuluri.github.io/sfdc-crm-agents/) | Salesforce AI Agent Portal: A comprehensive, interactive web application showcasing 40+ AI agents for Salesforce Customer Relationship Management (CRM) systems. |
 | 2026-03-05 | [crewaiagents](https://github.com/srinipusuluri/crewaiagents) | [Live page](https://srinipusuluri.github.io/crewaiagents/) | CrewAI Streamlit App: A comprehensive demonstration of CrewAI agents working together to complete complex tasks through a user-friendly Streamlit interface. |
+| 2026-02-28 | [af2026](https://github.com/srinipusuluri/af2026) | [Live page](https://srinipusuluri.github.io/af2026/) | 🚀 Agentforce Decoded – Advanced Learning Portal: Master Enterprise AI Agents with Deep Technical Architecture |
+| 2026-02-21 | [agentforce](https://github.com/srinipusuluri/agentforce) | [Live page](https://srinipusuluri.github.io/agentforce/) | AgentForce Portal: A comprehensive web-based portal showcasing Salesforce AgentForce - the AI Agent Platform for Enterprise. |
 | 2025-11-03 | [crm_agents_demo](https://github.com/srinipusuluri/crm_agents_demo) | [Live page](https://srinipusuluri.github.io/crm_agents_demo/) | 🤖 CRM AI Agents Demo: A comprehensive, vendor-agnostic playground for CRM-style AI agents built with Streamlit and MCP (Model Context Protocol). |
+| 2025-10-26 | [sfdc-adminX](https://github.com/srinipusuluri/sfdc-adminX) | [Live page](https://srinipusuluri.github.io/sfdc-adminX/) | AI agent learning hub with a tabbed end-to-end guide to building an AI agent, plus sample apps. |
+| 2025-10-23 | [llm-finetunew-steps](https://github.com/srinipusuluri/llm-finetunew-steps) | [Live page](https://srinipusuluri.github.io/llm-finetunew-steps/) | AI agent learning hub and sample apps for working with LLM agents. |
 | 2025-10-21 | [AI_FOR_ALL_Agentic_AI_Hub](https://github.com/srinipusuluri/AI_FOR_ALL_Agentic_AI_Hub) | [Live page](https://srinipusuluri.github.io/AI_FOR_ALL_Agentic_AI_Hub/) | AI/ML/LLM Comprehensive Framework Guide |
 | 2025-10-14 | [atforall-agenticcrmv.9](https://github.com/srinipusuluri/atforall-agenticcrmv.9) | [Live page](https://srinipusuluri.github.io/atforall-agenticcrmv.9/) | AI-Powered CRM Chat Application v9.0: An advanced Customer Relationship Management (CRM) system with integrated AI-powered chat interface, featuring intelligent conversational assistance, real-time data analytics, and comprehensive business process automation. |
 | 2025-10-14 | [atforall-agenticcrmv1](https://github.com/srinipusuluri/atforall-agenticcrmv1) | [Live page](https://srinipusuluri.github.io/atforall-agenticcrmv1/) | AI-Powered CRM Application: The very first public version of- A comprehensive Customer Relationship Management (CRM) system built with FastAPI backend and Streamlit frontend, featuring AI assistance capabilities. |
@@ -239,30 +268,38 @@ Grouped by topic, newest first in each group.
 | 2025-10-03 | [Vibe-Agentic-CRM-Portfolio](https://github.com/srinipusuluri/Vibe-Agentic-CRM-Portfolio) | — | Welcome to my personal portfolio website showcasing my expertise in AI, Salesforce, and CRM architecture. This site highlights my professional background, projects, and community contributions. |
 | 2025-09-27 | [aiagents](https://github.com/srinipusuluri/aiagents) | [Live page](https://srinipusuluri.github.io/aiagents/) | A web application built with Gradio that evaluates customer service chat transcripts and provides ratings (Good, Bad, or Neutral) using OpenAI's GPT-3.5-turbo model. |
 
-### RAG (9)
+### RAG (14)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-23 | [rag_lab_dec23](https://github.com/srinipusuluri/rag_lab_dec23) | — | RAG Lab: A local workbench for seeing how each RAG choice (document parser, chunking, retrieval method, embedding model, LLM and sampling settings) changes the answer, running fully offline by default. |
 | 2026-12-22 | [rag_course_interactive](https://github.com/srinipusuluri/rag_course_interactive) | [Live page](https://srinipusuluri.github.io/rag_course_interactive/) | RAGPath: RAG, The Complete 20-Chapter Field Guide: An interactive course portal with lab and demo code for every chapter and in-browser Python labs. |
 | 2026-12-20 | [rag_code_dec20](https://github.com/srinipusuluri/rag_code_dec20) | [Live page](https://srinipusuluri.github.io/rag_code_dec20/) | Simple RAG for Customer Service: A small, readable retrieval-augmented generation demo in one Python file that answers from an FAQ knowledge base. |
 | 2026-12-19 | [rag_code_dec19](https://github.com/srinipusuluri/rag_code_dec19) | — | Simple RAG for Customer Support: Class code for a self-contained retrieval-augmented generation pipeline. |
 | 2026-12-14 | [rag_complete_20_chapter_field_guide](https://github.com/srinipusuluri/rag_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/rag_complete_20_chapter_field_guide/) | RAG: A complete 20-chapter field guide to retrieval-augmented generation. |
 | 2026-12-14 | [ai_rag_use_case_lab](https://github.com/srinipusuluri/ai_rag_use_case_lab) | — | Simple RAG Lab: Ask questions about your own documents with a locally run model, see every step, tune the settings and measure answer quality. |
 | 2026-12-06 | [aiworld_course_advisor](https://github.com/srinipusuluri/aiworld_course_advisor) | [Live page](https://srinipusuluri.github.io/aiworld_course_advisor/) | AIVU Course Advisor: A RAG and context-graph chatbot for the AI Virtual University portal that asks about a student's background and recommends the next courses. |
+| 2026-11-30 | [ai_field_guide_llm_rag_mcp](https://github.com/srinipusuluri/ai_field_guide_llm_rag_mcp) | [Live page](https://srinipusuluri.github.io/ai_field_guide_llm_rag_mcp/) | AI Field Guide: LLM, RAG and MCP. |
+| 2026-11-30 | [srini-ai-architect-portfolio](https://github.com/srinipusuluri/srini-ai-architect-portfolio) | [Live page](https://srinipusuluri.github.io/srini-ai-architect-portfolio/) | Portfolio of Salesforce architecture, Agentic AI, RAG, MCP and hands-on learning projects. |
 | 2026-11-28 | [rag2027](https://github.com/srinipusuluri/rag2027) | [Live page](https://srinipusuluri.github.io/rag2027/) | RAG 2027: Everything about retrieval-augmented generation, a topic of the AI Field Guide 2027. |
 | 2026-11-08 | [rag-white-paper](https://github.com/srinipusuluri/rag-white-paper) | [Live page](https://srinipusuluri.github.io/rag-white-paper/) | RAG White Paper & RAG Lab: Companion repository for the technical paper "Retrieval-Augmented Generation: A Survey of Techniques and a Practical Guide to Hyperparameter Tuning", plus RAG Lab, the framework used to run the comparisons. |
 | 2025-11-02 | [advanced_rag](https://github.com/srinipusuluri/advanced_rag) | [Live page](https://srinipusuluri.github.io/advanced_rag/) | 🤖 AI Architect 2026 - Complete Self-Learning Guide: 🚀 Your comprehensive journey to becoming an AI Architect in 2026 |
+| 2025-10-22 | [ai-research-papers](https://github.com/srinipusuluri/ai-research-papers) | [Live page](https://srinipusuluri.github.io/ai-research-papers/) | AI / ML / LLM / RAG — arXiv Research Assistant: A beautiful, lightweight Streamlit app that lists recent AI/ML/LLM/RAG papers from arXiv, enriches them with Semantic Scholar citation counts, and shows clean summaries (abstract-based by default, optional... |
+| 2024-10-26 | [LLM-HANDSON3](https://github.com/srinipusuluri/LLM-HANDSON3) | — | Advanced RAG notebooks on financial data: ChromaDB, query expansion, cross-encoder reranking and query adapters. |
 
-### MCP (4)
+### MCP (7)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
 | 2026-12-14 | [mcp_engineering_academy_20_chapters](https://github.com/srinipusuluri/mcp_engineering_academy_20_chapters) | [Live page](https://srinipusuluri.github.io/mcp_engineering_academy_20_chapters/) | MCP Architecture & Engineering Academy: A 20-chapter course on the Model Context Protocol, including local, remote and hosted servers. |
+| 2026-11-30 | [ai_field_guide_llm_rag_mcp](https://github.com/srinipusuluri/ai_field_guide_llm_rag_mcp) | [Live page](https://srinipusuluri.github.io/ai_field_guide_llm_rag_mcp/) | AI Field Guide: LLM, RAG and MCP. |
+| 2026-11-30 | [srini-ai-architect-portfolio](https://github.com/srinipusuluri/srini-ai-architect-portfolio) | [Live page](https://srinipusuluri.github.io/srini-ai-architect-portfolio/) | Portfolio of Salesforce architecture, Agentic AI, RAG, MCP and hands-on learning projects. |
 | 2026-11-28 | [mcp2027](https://github.com/srinipusuluri/mcp2027) | [Live page](https://srinipusuluri.github.io/mcp2027/) | MCP 2027: Everything about the Model Context Protocol, a topic of the AI Field Guide 2027. |
 | 2026-11-11 | [mcp-gateway](https://github.com/srinipusuluri/mcp-gateway) | [Live page](https://srinipusuluri.github.io/mcp-gateway/) | MCP Gateway: Salesforce Code Mode for Claude: Claude writes one TypeScript program instead of making dozens of tool calls, and it runs in an isolated sandbox with no network and no secrets. |
+| 2026-08-15 | [Salesforce-_Custom_Apex-_MCP_Claude](https://github.com/srinipusuluri/Salesforce-_Custom_Apex-_MCP_Claude) | [Live page](https://srinipusuluri.github.io/Salesforce-_Custom_Apex-_MCP_Claude/) | Salesforce Apex + MCP + Claude — End-to-End Guide - Salesforce Custom Apex + MCP + Claude |
 | 2025-10-07 | [airline_reservation_system_mcp](https://github.com/srinipusuluri/airline_reservation_system_mcp) | [Live page](https://srinipusuluri.github.io/airline_reservation_system_mcp/) | An MCP (Model Context Protocol) server that provides tools for interacting with an airline reservation system through Claude/Cline. |
 
-### Claude (19)
+### Claude (24)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
@@ -271,32 +308,43 @@ Grouped by topic, newest first in each group.
 | 2026-11-10 | [claude_architect_100_qa](https://github.com/srinipusuluri/claude_architect_100_qa) | [Live page](https://srinipusuluri.github.io/claude_architect_100_qa/) | claude_architect_100_qa |
 | 2026-08-29 | [ClaudeLearningHub](https://github.com/srinipusuluri/ClaudeLearningHub) | [Live page](https://srinipusuluri.github.io/ClaudeLearningHub/) | Claude Learning Hub — Master the Claude API - Learn Claude by Anthropicfrom zero to advanced |
 | 2026-08-27 | [claudeprofile](https://github.com/srinipusuluri/claudeprofile) | [Live page](https://srinipusuluri.github.io/claudeprofile/) | Claude Architect — Interview Portfolio: Interview portfolio for the Claude Certified Architect track: system maps, production challenges, complex use cases, a 100-question drill bank, and a one-page résumé. |
+| 2026-08-15 | [Salesforce-_Custom_Apex-_MCP_Claude](https://github.com/srinipusuluri/Salesforce-_Custom_Apex-_MCP_Claude) | [Live page](https://srinipusuluri.github.io/Salesforce-_Custom_Apex-_MCP_Claude/) | Salesforce Apex + MCP + Claude — End-to-End Guide - Salesforce Custom Apex + MCP + Claude |
 | 2026-07-23 | [ClaudeCertifiedArchitectFoundationsPortal](https://github.com/srinipusuluri/ClaudeCertifiedArchitectFoundationsPortal) | [Live page](https://srinipusuluri.github.io/ClaudeCertifiedArchitectFoundationsPortal/) | Claude Certified Architect — Foundations Study Portal - Claude Certified ArchitectFoundations Portal |
 | 2026-07-18 | [CCAO-F-SET1](https://github.com/srinipusuluri/CCAO-F-SET1) | [Live page](https://srinipusuluri.github.io/CCAO-F-SET1/) | Claude Certified Associate — Foundations · Practice Simulator |
 | 2026-07-18 | [CCAR-F-SET1-](https://github.com/srinipusuluri/CCAR-F-SET1-) | [Live page](https://srinipusuluri.github.io/CCAR-F-SET1-/) | Claude Certified Architect — Foundations (CCAR-F) · Practice Simulator |
 | 2026-07-18 | [CCAR-P-SET1](https://github.com/srinipusuluri/CCAR-P-SET1) | [Live page](https://srinipusuluri.github.io/CCAR-P-SET1/) | Claude Certified Architect — Professional (CCAR-P) · Practice Simulator |
 | 2026-07-18 | [CCDV-F-SET1](https://github.com/srinipusuluri/CCDV-F-SET1) | [Live page](https://srinipusuluri.github.io/CCDV-F-SET1/) | Claude Certified Developer — Foundations (CCDV-F) · Practice Simulator |
 | 2026-07-18 | [Claude_Certifications](https://github.com/srinipusuluri/Claude_Certifications) | [Live page](https://srinipusuluri.github.io/Claude_Certifications/) | Four full practice-exam simulator sets and study guides for the Claude Certification Program — Associate, Developer, and Architect tracks. |
+| 2026-06-24 | [salesforce_claude_agents](https://github.com/srinipusuluri/salesforce_claude_agents) | [Live page](https://srinipusuluri.github.io/salesforce_claude_agents/) | Salesforce Claude Code Multi-Agent System: A production-ready Claude Code setup for Salesforce CoEs, SIs, and Architects — 4 AI agent streams covering the full org lifecycle: security analysis, reverse engineering, PR review, and new development. |
 | 2026-06-22 | [claude-architect-study-guide](https://github.com/srinipusuluri/claude-architect-study-guide) | [Live page](https://srinipusuluri.github.io/claude-architect-study-guide/) | Claude Certified Architect (CCA-F) — Study Guide - Agentic Architecture & Orchestration |
 | 2026-05-28 | [claude_skills_master](https://github.com/srinipusuluri/claude_skills_master) | [Live page](https://srinipusuluri.github.io/claude_skills_master/) | 🧠 Claude Skills — Master Reference: A comprehensive, searchable reference of all official Anthropic skills, Claude Code built-ins, and notable community skills for the Claude AI platform. |
 | 2026-05-28 | [claude-zero-to-hero](https://github.com/srinipusuluri/claude-zero-to-hero) | [Live page](https://srinipusuluri.github.io/claude-zero-to-hero/) | 🌐 Live Portal • 📚 Learn • ⌨️ Commands • 💡 Agent Ideas • 🎓 Certification |
+| 2026-05-25 | [cpq-data-sync-agent](https://github.com/srinipusuluri/cpq-data-sync-agent) | [Live page](https://srinipusuluri.github.io/cpq-data-sync-agent/) | A Claude Code plugin that synchronizes Salesforce CPQ metadata and record data between sandbox environments — with hardcoded ID detection, dependency-aware upsert, and full audit logging. |
 | 2026-05-24 | [claude-tutor](https://github.com/srinipusuluri/claude-tutor) | [Live page](https://srinipusuluri.github.io/claude-tutor/) | Claude Code Tutor — 30-Day High School Edition: An interactive, self-contained HTML visualizer that teaches Claude Code from zero to building real AI agents in 30 days. |
 | 2026-05-22 | [claude-email-agent](https://github.com/srinipusuluri/claude-email-agent) | [Live page](https://srinipusuluri.github.io/claude-email-agent/) | Enterprise Agent: Gmail → Slack → Google Calendar: Status: Working Stack: Python 3.11+ · Gmail API · Slack SDK · Google Calendar API · GCP OAuth 2.0 Author: Built with Claude Code |
 | 2026-05-22 | [claude-learning-portal](https://github.com/srinipusuluri/claude-learning-portal) | [Live page](https://srinipusuluri.github.io/claude-learning-portal/) | A comprehensive, beautifully designed portal for Claude AI products, documentation, learning resources, certifications, and interview preparation. |
 | 2026-05-20 | [claude-agentic-frameworks](https://github.com/srinipusuluri/claude-agentic-frameworks) | [Live page](https://srinipusuluri.github.io/claude-agentic-frameworks/) | 🤖 Claude Agentic Frameworks — Visual Guide: An interactive, single-page visual reference covering every major Claude AI agentic pattern — with flow diagrams, trace examples, variant breakdowns, and a side-by-side comparison table. |
 | 2026-05-20 | [crm-claude-agentic-patterns](https://github.com/srinipusuluri/crm-claude-agentic-patterns) | [Live page](https://srinipusuluri.github.io/crm-claude-agentic-patterns/) | A visual, interactive guide mapping Claude AI agentic patterns to real-world CRM workflows — with use cases, implementation flows, and integration targets. |
+| 2026-05-16 | [sfdc-admin-assist-claude-agent](https://github.com/srinipusuluri/sfdc-admin-assist-claude-agent) | [Live page](https://srinipusuluri.github.io/sfdc-admin-assist-claude-agent/) | Salesforce Virtual Admin Assistant: A natural-language Salesforce admin tool powered by Claude Haiku and the Model Context Protocol (MCP). Ask plain-English questions or give instructions — the AI issues the right Salesforce API calls and returns readable... |
+| 2026-05-07 | [sfdc-claude](https://github.com/srinipusuluri/sfdc-claude) | [Live page](https://srinipusuluri.github.io/sfdc-claude/) | ⚡ Salesforce × Claude Code: AI-assisted Salesforce development for every team — developers, architects, designers, testers, deployers, security, and audit. |
 
-### Machine Learning & Deep Learning (14)
+### Machine Learning & Deep Learning (20)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-09 | [ml_dl_llm_in_python_classroom](https://github.com/srinipusuluri/ml_dl_llm_in_python_classroom) | [Live page](https://srinipusuluri.github.io/ml_dl_llm_in_python_classroom/) | Machine Learning to LLMs — Zero-to-Practice: An interactive classroom on machine learning, deep learning and LLMs in Python. |
+| 2026-12-08 | [ai-ml-llm-projects-basics](https://github.com/srinipusuluri/ai-ml-llm-projects-basics) | [Live page](https://srinipusuluri.github.io/ai-ml-llm-projects-basics/) | 25 Beginner AI Projects: The AI Sunday beginner lab, with five small Python projects each in machine learning, neural networks, deep learning, NLP and LLMs. |
 | 2026-12-06 | [ml-playground](https://github.com/srinipusuluri/ml-playground) | [Live page](https://srinipusuluri.github.io/ml-playground/) | ML Playground: An interactive, offline, single-page app that teaches machine learning algorithms to high school students. |
 | 2026-12-06 | [ML_Algorithms_Lab](https://github.com/srinipusuluri/ML_Algorithms_Lab) | [Live page](https://srinipusuluri.github.io/ML_Algorithms_Lab/) | ML Algorithms Lab: Eight classic machine learning algorithms, each as a commented Python teaching script plus an interactive web UI. |
 | 2026-11-28 | [8-MLAlgorithms2027](https://github.com/srinipusuluri/8-MLAlgorithms2027) | [Live page](https://srinipusuluri.github.io/8-MLAlgorithms2027/) | 8 ML Algorithms 2027: A learning site on eight core machine learning algorithms. |
 | 2026-11-28 | [aiml2027](https://github.com/srinipusuluri/aiml2027) | [Live page](https://srinipusuluri.github.io/aiml2027/) | AI & ML 2027: The AI and machine learning topic of the AI Field Guide 2027. |
+| 2026-11-19 | [ai_ml_dl_llm_class](https://github.com/srinipusuluri/ai_ml_dl_llm_class) | [Live page](https://srinipusuluri.github.io/ai_ml_dl_llm_class/) | AI · ML · DL · LLM Class: An interactive classroom toolkit that teaches how machines learn, from a straight line to the idea behind ChatGPT and Claude, aimed at high-school students. |
+| 2026-10-10 | [quantum-basics](https://github.com/srinipusuluri/quantum-basics) | [Live page](https://srinipusuluri.github.io/quantum-basics/) | Quantum ML Lab \| Explore • Build • Collaborate - Quantum Machine LearningExplore. Build. Benchmark. |
 | 2026-06-07 | [all-about-ai](https://github.com/srinipusuluri/all-about-ai) | [Live page](https://srinipusuluri.github.io/all-about-ai/) | Your Comprehensive Machine Learning & Deep Learning Mastery Portal |
 | 2026-04-15 | [ai-teaching](https://github.com/srinipusuluri/ai-teaching) | [Live page](https://srinipusuluri.github.io/ai-teaching/) | A machine learning-powered web application that predicts the risk of hospital readmission using a Random Forest classifier and Streamlit UI. |
 | 2026-03-06 | [yolocarqr](https://github.com/srinipusuluri/yolocarqr) | [Live page](https://srinipusuluri.github.io/yolocarqr/) | A Streamlit web application that uses YOLO (You Only Look Once) for object detection and EasyOCR for text recognition to automatically detect car number plates and identify car colors from uploaded images. |
+| 2025-10-22 | [ai-research-papers](https://github.com/srinipusuluri/ai-research-papers) | [Live page](https://srinipusuluri.github.io/ai-research-papers/) | AI / ML / LLM / RAG — arXiv Research Assistant: A beautiful, lightweight Streamlit app that lists recent AI/ML/LLM/RAG papers from arXiv, enriches them with Semantic Scholar citation counts, and shows clean summaries (abstract-based by default, optional... |
+| 2025-10-21 | [AI_FOR_ALL_Agentic_AI_Hub](https://github.com/srinipusuluri/AI_FOR_ALL_Agentic_AI_Hub) | [Live page](https://srinipusuluri.github.io/AI_FOR_ALL_Agentic_AI_Hub/) | AI/ML/LLM Comprehensive Framework Guide |
 | 2025-10-17 | [yolo_vision_usecases](https://github.com/srinipusuluri/yolo_vision_usecases) | [Live page](https://srinipusuluri.github.io/yolo_vision_usecases/) | 🎯 YOLO Vision Models - Comprehensive Use Cases Platform: Welcome to the most comprehensive YOLO-powered vision analytics suite! |
 | 2025-10-07 | [Ai_Algorithms_2025](https://github.com/srinipusuluri/Ai_Algorithms_2025) | [Live page](https://srinipusuluri.github.io/Ai_Algorithms_2025/) | A comprehensive, interactive web application showcasing AI algorithms organized by categories. This educational resource provides descriptions, use cases, and quick links to learning resources for each algorithm. |
 | 2025-10-07 | [cnn_image_classification](https://github.com/srinipusuluri/cnn_image_classification) | [Live page](https://srinipusuluri.github.io/cnn_image_classification/) | Simple CNN Image Classification: This project implements a simple Convolutional Neural Network (CNN) for handwritten digit classification using the MNIST dataset. Built with PyTorch for optimal performance on Mac hardware. |
@@ -305,13 +353,14 @@ Grouped by topic, newest first in each group.
 | 2025-10-03 | [yolo_object_detect](https://github.com/srinipusuluri/yolo_object_detect) | [Live page](https://srinipusuluri.github.io/yolo_object_detect/) | YOLO object detection with a motion-highlighting alarm system in Python. |
 | 2024-10-26 | [AI-ML-Algorithms](https://github.com/srinipusuluri/AI-ML-Algorithms) | [Live page](https://srinipusuluri.github.io/AI-ML-Algorithms/) | AI and ML algorithms class material. Placeholder, content coming soon. |
 
-### Salesforce (32)
+### Salesforce (34)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
 | 2026-12-05 | [sfdc_fde_field_academy](https://github.com/srinipusuluri/sfdc_fde_field_academy) | [Live page](https://srinipusuluri.github.io/sfdc_fde_field_academy/) | FDE Field Academy: A Salesforce Forward Deployed Engineer learning portal: roadmap, architecture, scenarios, interview preparation and quizzes. |
 | 2026-12-02 | [Salesforce_Release_Catch_Up](https://github.com/srinipusuluri/Salesforce_Release_Catch_Up) | [Live page](https://srinipusuluri.github.io/Salesforce_Release_Catch_Up/) | Salesforce Release & Certification Maintenance: A catch-up page for Admins and Architects. |
 | 2026-12-02 | [sfdc](https://github.com/srinipusuluri/sfdc) | [Live page](https://srinipusuluri.github.io/sfdc/) | Srini Pusuluri's verified Salesforce certifications. |
+| 2026-11-30 | [srini-ai-architect-portfolio](https://github.com/srinipusuluri/srini-ai-architect-portfolio) | [Live page](https://srinipusuluri.github.io/srini-ai-architect-portfolio/) | Portfolio of Salesforce architecture, Agentic AI, RAG, MCP and hands-on learning projects. |
 | 2026-11-24 | [sfdc_agentforce_sitehelper](https://github.com/srinipusuluri/sfdc_agentforce_sitehelper) | [Live page](https://srinipusuluri.github.io/sfdc_agentforce_sitehelper/) | Agentforce Site Helper: An end-to-end Salesforce Agentforce build, with agents for self-service and human handoff and the Slack alerts around them. |
 | 2026-11-23 | [ai-native-salesforce-sdlc](https://github.com/srinipusuluri/ai-native-salesforce-sdlc) | [Live page](https://srinipusuluri.github.io/ai-native-salesforce-sdlc/) | AI-Native Salesforce SDLC: Interactive single-page explainer on how GenAI, Claude, Claude Code and Claude Cowork fit across the Salesforce SDLC and Scrum. |
 | 2026-08-15 | [Salesforce-_Custom_Apex-_MCP_Claude](https://github.com/srinipusuluri/Salesforce-_Custom_Apex-_MCP_Claude) | [Live page](https://srinipusuluri.github.io/Salesforce-_Custom_Apex-_MCP_Claude/) | Salesforce Apex + MCP + Claude — End-to-End Guide - Salesforce Custom Apex + MCP + Claude |
@@ -341,24 +390,44 @@ Grouped by topic, newest first in each group.
 | 2026-01-19 | [sfdcapex2026](https://github.com/srinipusuluri/sfdcapex2026) | [Live page](https://srinipusuluri.github.io/sfdcapex2026/) | 30-Day Apex Learning Plan: A comprehensive interactive learning platform for mastering Salesforce Apex development from beginner to advanced level. |
 | 2025-10-26 | [sfdc-adminX](https://github.com/srinipusuluri/sfdc-adminX) | [Live page](https://srinipusuluri.github.io/sfdc-adminX/) | AI agent learning hub with a tabbed end-to-end guide to building an AI agent, plus sample apps. |
 | 2025-10-26 | [sfdcc-adminX](https://github.com/srinipusuluri/sfdcc-adminX) | [Live page](https://srinipusuluri.github.io/sfdcc-adminX/) | Placeholder repository, content coming soon. |
+| 2025-10-03 | [Vibe-Agentic-CRM-Portfolio](https://github.com/srinipusuluri/Vibe-Agentic-CRM-Portfolio) | — | Welcome to my personal portfolio website showcasing my expertise in AI, Salesforce, and CRM architecture. This site highlights my professional background, projects, and community contributions. |
 
-### AI Learning Portals & Hubs (19)
+### AI Learning Portals & Hubs (38)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-21 | [quantum_ai_research_learning_hub](https://github.com/srinipusuluri/quantum_ai_research_learning_hub) | [Live page](https://srinipusuluri.github.io/quantum_ai_research_learning_hub/) | Quantum Computing & Quantum AI Research Map: A guided path from mathematics and physics to quantum algorithms, quantum machine learning, hands-on projects and PhD research. |
+| 2026-12-20 | [llm_complete_20_chapter_field_guide](https://github.com/srinipusuluri/llm_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/llm_complete_20_chapter_field_guide/) | LLM Engineering Academy: A 20-chapter practical guide to language models, Transformers, training, prompting, RAG, agents, MCP, evaluation and security. |
 | 2026-12-15 | [ai_world_learning_hub](https://github.com/srinipusuluri/ai_world_learning_hub) | [Live page](https://srinipusuluri.github.io/ai_world_learning_hub/) | AI World Learning Hub: A landing site for Srini's AI learning resources. |
+| 2026-12-14 | [mcp_engineering_academy_20_chapters](https://github.com/srinipusuluri/mcp_engineering_academy_20_chapters) | [Live page](https://srinipusuluri.github.io/mcp_engineering_academy_20_chapters/) | MCP Architecture & Engineering Academy: A 20-chapter course on the Model Context Protocol, including local, remote and hosted servers. |
+| 2026-12-14 | [rag_complete_20_chapter_field_guide](https://github.com/srinipusuluri/rag_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/rag_complete_20_chapter_field_guide/) | RAG: A complete 20-chapter field guide to retrieval-augmented generation. |
+| 2026-12-13 | [google_adk_learning_academy](https://github.com/srinipusuluri/google_adk_learning_academy) | [Live page](https://srinipusuluri.github.io/google_adk_learning_academy/) | Google ADK Academy: a zero-to-production portal for building AI agents and shipping them on Google Cloud. |
+| 2026-12-11 | [quantum_cybersecurity_academy](https://github.com/srinipusuluri/quantum_cybersecurity_academy) | [Live page](https://srinipusuluri.github.io/quantum_cybersecurity_academy/) | Quantum & Cybersecurity Academy: A high-school-to-expert roadmap to build the next generation of cyber and quantum thinkers. |
+| 2026-12-11 | [data_ai_platforms_academy](https://github.com/srinipusuluri/data_ai_platforms_academy) | [Live page](https://srinipusuluri.github.io/data_ai_platforms_academy/) | Data + AI Platform Academy: An interactive single-page portal on Datadog, Snowflake and Databricks and how they fit together in enterprise AI: architectures, setup, labs, job market and interview prep. |
+| 2026-12-11 | [ai_agent_security_academy](https://github.com/srinipusuluri/ai_agent_security_academy) | [Live page](https://srinipusuluri.github.io/ai_agent_security_academy/) | AI Agent Security Academy: A free learning portal for securing AI agents: OWASP Agentic Top 10 threats, MCP and A2A security, RAG and tool controls, a 24-week roadmap, 18 hands-on labs, certification paths and a quiz. |
 | 2026-12-08 | [ai-projects-basics](https://github.com/srinipusuluri/ai-projects-basics) | [Live page](https://srinipusuluri.github.io/ai-projects-basics/) | AI Sunday Projects Basics Hub: One page linking all four AI Sunday beginner project portals (Python, TypeScript, AI/ML/LLM and Claude), 100 projects in total. |
+| 2026-12-05 | [sfdc_fde_field_academy](https://github.com/srinipusuluri/sfdc_fde_field_academy) | [Live page](https://srinipusuluri.github.io/sfdc_fde_field_academy/) | FDE Field Academy: A Salesforce Forward Deployed Engineer learning portal: roadmap, architecture, scenarios, interview preparation and quizzes. |
 | 2026-12-04 | [aiworld_qarole](https://github.com/srinipusuluri/aiworld_qarole) | [Live page](https://srinipusuluri.github.io/aiworld_qarole/) | QA × AI — The Trust Engineering Academy: A learning portal on moving from manual QA to AI trust engineer. |
 | 2026-12-03 | [aiworld_projects](https://github.com/srinipusuluri/aiworld_projects) | [Live page](https://srinipusuluri.github.io/aiworld_projects/) | AI World Projects: Hands-on AI projects for students, from the AI Sunday: AI Engineer Projects Challenge. |
 | 2026-12-03 | [ai_atlas_library](https://github.com/srinipusuluri/ai_atlas_library) | [Live page](https://srinipusuluri.github.io/ai_atlas_library/) | AI Atlas Library: A curated digital library of free and open learning resources on ML, deep learning, NLP, LLMs, agentic AI, architecture, security and AWS. |
 | 2026-11-30 | [ai_field_guide_llm_rag_mcp](https://github.com/srinipusuluri/ai_field_guide_llm_rag_mcp) | [Live page](https://srinipusuluri.github.io/ai_field_guide_llm_rag_mcp/) | AI Field Guide: LLM, RAG and MCP. |
+| 2026-11-30 | [google_adk_agent_builder](https://github.com/srinipusuluri/google_adk_agent_builder) | [Live page](https://srinipusuluri.github.io/google_adk_agent_builder/) | Google ADK Agent Builder Academy. |
+| 2026-11-29 | [OpenMed2027](https://github.com/srinipusuluri/OpenMed2027) | [Live page](https://srinipusuluri.github.io/OpenMed2027/) | OpenMed Academy: An interactive, self-directed medical learning map with open educational resources, MBBS curriculum orientation, and PG NEET and USMLE study hubs. |
 | 2026-11-28 | [AIWorld](https://github.com/srinipusuluri/AIWorld) | [Live page](https://srinipusuluri.github.io/AIWorld/) | AI Virtual University: Learning Portal: A single-page learning portal for AI, LLMs, agents, robotics, quantum computing and responsible AI, all in one self-contained HTML file. |
 | 2026-11-28 | [ai-field-guide-2027](https://github.com/srinipusuluri/ai-field-guide-2027) | [Live page](https://srinipusuluri.github.io/ai-field-guide-2027/) | AI Field Guide 2027: Hub for a topic-by-topic field guide to Python, AI/ML, LLMs, RAG, LangChain, MCP and LLM gateways, from first principles to production. |
+| 2026-11-24 | [claude_enterprise_fde_academy](https://github.com/srinipusuluri/claude_enterprise_fde_academy) | [Live page](https://srinipusuluri.github.io/claude_enterprise_fde_academy/) | Claude Enterprise FDE Academy: Take Claude from prototype to production. A practical academy for Forward Deployed Engineers implementing Claude. |
 | 2026-11-21 | [ai_books](https://github.com/srinipusuluri/ai_books) | [Live page](https://srinipusuluri.github.io/ai_books/) | AI Simplified: A series of AI books for high schoolers. Start your AI journey with no fear and no jargon. |
 | 2026-11-05 | [ai2026nov-portal](https://github.com/srinipusuluri/ai2026nov-portal) | [Live page](https://srinipusuluri.github.io/ai2026nov-portal/) | AI Mastery — End-to-End Learning Portal: End-to-end AI Master Learning Portal: in-depth lessons on AI, ML, deep learning, LLMs, RAG, agents, MCP, governance, evaluation and MLOps. |
 | 2026-09-21 | [ai-everything-book](https://github.com/srinipusuluri/ai-everything-book) | — | Learn AI, end to end: Sixteen modules, in the order the field actually builds on itself — from the math under a linear model to shipping a governed, evaluated agent in production. |
+| 2026-08-29 | [ClaudeLearningHub](https://github.com/srinipusuluri/ClaudeLearningHub) | [Live page](https://srinipusuluri.github.io/ClaudeLearningHub/) | Claude Learning Hub — Master the Claude API - Learn Claude by Anthropicfrom zero to advanced |
 | 2026-06-11 | [stanford_ai](https://github.com/srinipusuluri/stanford_ai) | [Live page](https://srinipusuluri.github.io/stanford_ai/) | Stanford AI Courses - Stanford Free AI Courses on YouTube |
+| 2026-05-26 | [Learn_telugu_30_days](https://github.com/srinipusuluri/Learn_telugu_30_days) | [Live page](https://srinipusuluri.github.io/Learn_telugu_30_days/) | Telugu Learning Portal — Learn Telugu in 30 Days! 🌟: A fun, interactive web app for English-speaking kids (ages 5–10) to learn Telugu letters, words, and sentences through a structured 30-day plan with quizzes. |
+| 2026-05-22 | [claude-learning-portal](https://github.com/srinipusuluri/claude-learning-portal) | [Live page](https://srinipusuluri.github.io/claude-learning-portal/) | A comprehensive, beautifully designed portal for Claude AI products, documentation, learning resources, certifications, and interview preparation. |
+| 2026-03-14 | [1MAIJobJourney](https://github.com/srinipusuluri/1MAIJobJourney) | [Live page](https://srinipusuluri.github.io/1MAIJobJourney/) | 🚀 AI $1M Career Learning Hub: Your complete roadmap to become an AI engineer • architect • founder |
+| 2026-02-28 | [af2026](https://github.com/srinipusuluri/af2026) | [Live page](https://srinipusuluri.github.io/af2026/) | 🚀 Agentforce Decoded – Advanced Learning Portal: Master Enterprise AI Agents with Deep Technical Architecture |
 | 2025-11-01 | [ai_architect_2026](https://github.com/srinipusuluri/ai_architect_2026) | — | 🤖 AI Architect 2026 - Complete Self-Learning Guide: 🚀 Your comprehensive journey to becoming an AI Architect in 2026 |
+| 2025-10-26 | [sfdc-adminX](https://github.com/srinipusuluri/sfdc-adminX) | [Live page](https://srinipusuluri.github.io/sfdc-adminX/) | AI agent learning hub with a tabbed end-to-end guide to building an AI agent, plus sample apps. |
+| 2025-10-23 | [llm-finetunew-steps](https://github.com/srinipusuluri/llm-finetunew-steps) | [Live page](https://srinipusuluri.github.io/llm-finetunew-steps/) | AI agent learning hub and sample apps for working with LLM agents. |
 | 2025-10-21 | [ai_architect_primer](https://github.com/srinipusuluri/ai_architect_primer) | [Live page](https://srinipusuluri.github.io/ai_architect_primer/) | AI Architect Primer: Complete AI/ML/LLM Learning Platform: 🚀 Master the complete AI/ML ecosystem from foundational concepts to production deployment |
 | 2025-10-21 | [ai-for-rural](https://github.com/srinipusuluri/ai-for-rural) | [Live page](https://srinipusuluri.github.io/ai-for-rural/) | SeedSpark — Rural AI Mentor (Nonprofit) |
 | 2025-10-15 | [ai-for-all-global-university](https://github.com/srinipusuluri/ai-for-all-global-university) | [Live page](https://srinipusuluri.github.io/ai-for-all-global-university/) | 🤖 AI for All Virtual University: Mission: Enable everyone to learn and build AI step by step. Vision: Democratize AI so it's accessible to all, empowering innovation. Goal: Empowering global AI education for everyone, everywhere. |
@@ -386,20 +455,37 @@ Grouped by topic, newest first in each group.
 | 2026-02-13 | [togaf](https://github.com/srinipusuluri/togaf) | [Live page](https://srinipusuluri.github.io/togaf/) | TOGAF Visualizer: An interactive web-based visualizer for The Open Group Architecture Framework (TOGAF) built with React and D3.js. |
 | 2026-02-12 | [AIArchitecture](https://github.com/srinipusuluri/AIArchitecture) | [Live page](https://srinipusuluri.github.io/AIArchitecture/) | A comprehensive, interactive web-based knowledge repository for AI architecture concepts, patterns, and best practices. |
 
-### Interview, Certification & Careers (12)
+### Interview, Certification & Careers (29)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
 | 2026-12-07 | [ai_job_match_salary_advisor](https://github.com/srinipusuluri/ai_job_match_salary_advisor) | [Live page](https://srinipusuluri.github.io/ai_job_match_salary_advisor/) | AI Job Match & Salary Advisor: Pick your skills and years of experience to find matching AI, GenAI, Salesforce and agentic AI careers, with estimated USD salaries and LinkedIn searches. |
 | 2026-12-04 | [enterprise_ai_interview_studio](https://github.com/srinipusuluri/enterprise_ai_interview_studio) | [Live page](https://srinipusuluri.github.io/enterprise_ai_interview_studio/) | Enterprise AI Interview Studio: Interview prep portal with 100 Q&As on enterprise AI, agentic AI, RAG, MCP, Salesforce and AI architecture. |
+| 2026-12-03 | [PyMaster](https://github.com/srinipusuluri/PyMaster) | [Live page](https://srinipusuluri.github.io/PyMaster/) | Python Interview Studio: 360 Python interview questions across nine categories and four difficulty levels, plus a scored mixed quiz. |
+| 2026-12-02 | [Salesforce_Release_Catch_Up](https://github.com/srinipusuluri/Salesforce_Release_Catch_Up) | [Live page](https://srinipusuluri.github.io/Salesforce_Release_Catch_Up/) | Salesforce Release & Certification Maintenance: A catch-up page for Admins and Architects. |
+| 2026-12-02 | [ai_agent_builder_interview_qa](https://github.com/srinipusuluri/ai_agent_builder_interview_qa) | [Live page](https://srinipusuluri.github.io/ai_agent_builder_interview_qa/) | AI Agent Builder Interview Mastery: Interview questions and answers for AI agent builders. |
+| 2026-12-02 | [sfdc](https://github.com/srinipusuluri/sfdc) | [Live page](https://srinipusuluri.github.io/sfdc/) | Srini Pusuluri's verified Salesforce certifications. |
 | 2026-11-29 | [ai_engineer_interview_master_series](https://github.com/srinipusuluri/ai_engineer_interview_master_series) | [Live page](https://srinipusuluri.github.io/ai_engineer_interview_master_series/) | AI Engineer Interview Master Series: Your one-stop hub for AI interview preparation: architecture, system design and principal-level toolkits. |
+| 2026-11-10 | [claude_architect_100_qa](https://github.com/srinipusuluri/claude_architect_100_qa) | [Live page](https://srinipusuluri.github.io/claude_architect_100_qa/) | claude_architect_100_qa |
 | 2026-11-09 | [principal_ai_interview_toolkit](https://github.com/srinipusuluri/principal_ai_interview_toolkit) | [Live page](https://srinipusuluri.github.io/principal_ai_interview_toolkit/) | Principal AI Engineer & Architect Interview Toolkit: A single-page, practice-first study guide: 8 domains, 80 interview questions with model answers and common pitfalls, a whiteboard drill per domain, and 66 link-checked learning resources. |
 | 2026-08-06 | [ai_architect_interview_prep](https://github.com/srinipusuluri/ai_architect_interview_prep) | [Live page](https://srinipusuluri.github.io/ai_architect_interview_prep/) | AI Solutions Engineer interview prep deck: verified questions and the agent stack you may be asked to draw. |
 | 2026-07-29 | [ai-solutions-architect-1000-questions](https://github.com/srinipusuluri/ai-solutions-architect-1000-questions) | [Live page](https://srinipusuluri.github.io/ai-solutions-architect-1000-questions/) | Target roles: AI Solutions Architect, Principal AI Architect, Applied AI Architect, Forward Deployed Architect Target companies: Microsoft, Amazon (AWS), OpenAI, Anthropic, Salesforce, Google (Cloud/DeepMind) |
 | 2026-07-29 | [ai-systems-design-1000-interview-questions](https://github.com/srinipusuluri/ai-systems-design-1000-interview-questions) | [Live page](https://srinipusuluri.github.io/ai-systems-design-1000-interview-questions/) | Domain 1 — LLM Fundamentals (50 Questions): Difficulty legend: 🟢 Foundational · 🟡 Intermediate · 🔴 Senior/Staff Use: Warm-up round for AI architect interviews. Every question should be answerable in 3–6 minutes with a diagram or a trade-off table. |
+| 2026-07-23 | [ClaudeCertifiedArchitectFoundationsPortal](https://github.com/srinipusuluri/ClaudeCertifiedArchitectFoundationsPortal) | [Live page](https://srinipusuluri.github.io/ClaudeCertifiedArchitectFoundationsPortal/) | Claude Certified Architect — Foundations Study Portal - Claude Certified ArchitectFoundations Portal |
+| 2026-07-18 | [CCAO-F-SET1](https://github.com/srinipusuluri/CCAO-F-SET1) | [Live page](https://srinipusuluri.github.io/CCAO-F-SET1/) | Claude Certified Associate — Foundations · Practice Simulator |
+| 2026-07-18 | [CCAR-F-SET1-](https://github.com/srinipusuluri/CCAR-F-SET1-) | [Live page](https://srinipusuluri.github.io/CCAR-F-SET1-/) | Claude Certified Architect — Foundations (CCAR-F) · Practice Simulator |
+| 2026-07-18 | [CCAR-P-SET1](https://github.com/srinipusuluri/CCAR-P-SET1) | [Live page](https://srinipusuluri.github.io/CCAR-P-SET1/) | Claude Certified Architect — Professional (CCAR-P) · Practice Simulator |
+| 2026-07-18 | [CCDV-F-SET1](https://github.com/srinipusuluri/CCDV-F-SET1) | [Live page](https://srinipusuluri.github.io/CCDV-F-SET1/) | Claude Certified Developer — Foundations (CCDV-F) · Practice Simulator |
+| 2026-07-18 | [Claude_Certifications](https://github.com/srinipusuluri/Claude_Certifications) | [Live page](https://srinipusuluri.github.io/Claude_Certifications/) | Four full practice-exam simulator sets and study guides for the Claude Certification Program — Associate, Developer, and Architect tracks. |
+| 2026-06-22 | [claude-architect-study-guide](https://github.com/srinipusuluri/claude-architect-study-guide) | [Live page](https://srinipusuluri.github.io/claude-architect-study-guide/) | Claude Certified Architect (CCA-F) — Study Guide - Agentic Architecture & Orchestration |
 | 2026-06-14 | [sat-prep](https://github.com/srinipusuluri/sat-prep) | [Live page](https://srinipusuluri.github.io/sat-prep/) | SAT Prep Portal - Complete Mastery Guide - 🚀 Dominate the SAT |
+| 2026-05-28 | [claude-zero-to-hero](https://github.com/srinipusuluri/claude-zero-to-hero) | [Live page](https://srinipusuluri.github.io/claude-zero-to-hero/) | 🌐 Live Portal • 📚 Learn • ⌨️ Commands • 💡 Agent Ideas • 🎓 Certification |
 | 2026-05-26 | [uscis-citizinship-test](https://github.com/srinipusuluri/uscis-citizinship-test) | — | 🇺🇸 USCIS Naturalization Interview Prep — Complete Guide: Built for Employment-Based (EB) Green Card holders completing their 5-year LPR requirement A single-page, zero-dependency web app to pass the USCIS citizenship interview on the first attempt. |
+| 2026-05-23 | [dataanalysis](https://github.com/srinipusuluri/dataanalysis) | [Live page](https://srinipusuluri.github.io/dataanalysis/) | 🚀 Data Analyst Career Launchpad: A comprehensive, all-in-one career portal for IT & Data Analytics graduates Master skills, build real projects, ace interviews, and land your dream data job. |
 | 2026-03-14 | [1MAIJobJourney](https://github.com/srinipusuluri/1MAIJobJourney) | [Live page](https://srinipusuluri.github.io/1MAIJobJourney/) | 🚀 AI $1M Career Learning Hub: Your complete roadmap to become an AI engineer • architect • founder |
+| 2026-03-07 | [sfdc-arch-cheat-sheet](https://github.com/srinipusuluri/sfdc-arch-cheat-sheet) | [Live page](https://srinipusuluri.github.io/sfdc-arch-cheat-sheet/) | A comprehensive study guide for Salesforce Architect certifications, covering all domain and meta architect exams. |
+| 2026-02-26 | [ctichecklist](https://github.com/srinipusuluri/ctichecklist) | [Live page](https://srinipusuluri.github.io/ctichecklist/) | 🚀 Salesforce Certified Technical Architect (CTA) Study Guide: Your Complete Roadmap to CTA Success! 🎯 |
+| 2026-01-25 | [sfdcarchs2026](https://github.com/srinipusuluri/sfdcarchs2026) | [Live page](https://srinipusuluri.github.io/sfdcarchs2026/) | Comprehensive study guide and reference material for Salesforce Platform Architect certifications including Data, Integration, Identity & Access Management, Sharing & Visibility, and Development Lifecycle & Deployment... |
 | 2025-11-02 | [genai-nvidia](https://github.com/srinipusuluri/genai-nvidia) | [Live page](https://srinipusuluri.github.io/genai-nvidia/) | NVIDIA Generative AI LLM Certification Study Guide: A comprehensive, interactive web application designed to help you prepare for the NVIDIA-Certified Associate: Generative AI LLM Professional certification exam. |
 | 2025-10-14 | [resume](https://github.com/srinipusuluri/resume) | [Live page](https://srinipusuluri.github.io/resume/) | SRINIVASA (SRINI) PUSULURI Senior AI Architect \| CRM AI Transformation Leader \| Agentic AI Innovator 📍 [Frisco, TX USA] \| 🌐 https://www.linkedin.com/in/pusulurisrinivasa/ \| ✉️ psrao.hclt@gmail.com \| Github:... |
 
@@ -441,20 +527,28 @@ Grouped by topic, newest first in each group.
 | 2025-09-27 | [PUBLICATIONS](https://github.com/srinipusuluri/PUBLICATIONS) | [Live page](https://srinipusuluri.github.io/PUBLICATIONS/) | Publications by Srini Pusuluri. Placeholder, see MY-PUBLICATIONS for current content. |
 | 2024-10-28 | [MY-PUBLICATIONS](https://github.com/srinipusuluri/MY-PUBLICATIONS) | [Live page](https://srinipusuluri.github.io/MY-PUBLICATIONS/) | 📘 100 CRM AI Use Cases: A comprehensive collection of 100 real-world CRM (Customer Relationship Management) AI use cases, authored by Srini Pusuluri (M.Tech, IIT Kharagpur) — Salesforce CRM & AI Architect, with 20+ years of IT experience and... |
 
-### Cloud & Data (5)
+### Cloud & Data (10)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
 | 2026-12-19 | [aws_core_architect_lab](https://github.com/srinipusuluri/aws_core_architect_lab) | — | AWS Core Architect Lab. Content coming soon. |
 | 2026-12-11 | [data_ai_platforms_academy](https://github.com/srinipusuluri/data_ai_platforms_academy) | [Live page](https://srinipusuluri.github.io/data_ai_platforms_academy/) | Data + AI Platform Academy: An interactive single-page portal on Datadog, Snowflake and Databricks and how they fit together in enterprise AI: architectures, setup, labs, job market and interview prep. |
 | 2026-11-23 | [aws-deploy-methods-code](https://github.com/srinipusuluri/aws-deploy-methods-code) | [Live page](https://srinipusuluri.github.io/aws-deploy-methods-code/) | AWS Deploy Methods: Claude Chatbot in Seven Levels: Reference implementation of a Claude-powered chatbot on AWS, built up in seven releases from a public Q&A demo to a governed multi-tenant AI gateway, each level with its own source folder and SAM template. |
+| 2026-08-14 | [AWS-Agent-Deploy-Methods](https://github.com/srinipusuluri/AWS-Agent-Deploy-Methods) | [Live page](https://srinipusuluri.github.io/AWS-Agent-Deploy-Methods/) | AWS AI Agent Deployment Atlas — QR Edition - Ship your AI agent on AWS.Twelve ways, one map, real code. |
+| 2026-05-25 | [cpq-data-sync-agent](https://github.com/srinipusuluri/cpq-data-sync-agent) | [Live page](https://srinipusuluri.github.io/cpq-data-sync-agent/) | A Claude Code plugin that synchronizes Salesforce CPQ metadata and record data between sandbox environments — with hardcoded ID detection, dependency-aware upsert, and full audit logging. |
 | 2026-05-23 | [dataanalysis](https://github.com/srinipusuluri/dataanalysis) | [Live page](https://srinipusuluri.github.io/dataanalysis/) | 🚀 Data Analyst Career Launchpad: A comprehensive, all-in-one career portal for IT & Data Analytics graduates Master skills, build real projects, ace interviews, and land your dream data job. |
+| 2026-01-24 | [sfdccrm2026](https://github.com/srinipusuluri/sfdccrm2026) | [Live page](https://srinipusuluri.github.io/sfdccrm2026/) | A comprehensive, interactive single-page guide to the complete Salesforce Revenue Cloud ecosystem - from Go-To-Market (GTM) campaigns to Customer Success Management (CSM). |
 | 2025-10-21 | [vllm-deepseek-ocrv1](https://github.com/srinipusuluri/vllm-deepseek-ocrv1) | [Live page](https://srinipusuluri.github.io/vllm-deepseek-ocrv1/) | DeepSeek OCR Analysis App: A Streamlit web application for analyzing images using DeepSeek's advanced OCR model from Hugging Face. |
+| 2025-10-09 | [llm_models_cost_benifit_analysis](https://github.com/srinipusuluri/llm_models_cost_benifit_analysis) | [Live page](https://srinipusuluri.github.io/llm_models_cost_benifit_analysis/) | 🤖 LLM Models Cost-Benefit Analysis & Evaluation Framework: A comprehensive Python application for evaluating and benchmarking Large Language Models (LLMs) using LangChain, LangGraph, and LangFuse with a Streamlit UI. |
+| 2024-10-26 | [LLM-HANDSON3](https://github.com/srinipusuluri/LLM-HANDSON3) | — | Advanced RAG notebooks on financial data: ChromaDB, query expansion, cross-encoder reranking and query adapters. |
 
-### AI Security (2)
+### AI Security (5)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-11 | [quantum_cybersecurity_academy](https://github.com/srinipusuluri/quantum_cybersecurity_academy) | [Live page](https://srinipusuluri.github.io/quantum_cybersecurity_academy/) | Quantum & Cybersecurity Academy: A high-school-to-expert roadmap to build the next generation of cyber and quantum thinkers. |
+| 2026-12-11 | [ai_agent_security_academy](https://github.com/srinipusuluri/ai_agent_security_academy) | [Live page](https://srinipusuluri.github.io/ai_agent_security_academy/) | AI Agent Security Academy: A free learning portal for securing AI agents: OWASP Agentic Top 10 threats, MCP and A2A security, RAG and tool controls, a 24-week roadmap, 18 hands-on labs, certification paths and a quiz. |
+| 2026-02-23 | [mistralobserve](https://github.com/srinipusuluri/mistralobserve) | [Live page](https://srinipusuluri.github.io/mistralobserve/) | Mistral 7B Local Chat with Security Testing: A comprehensive Streamlit application for local LLM chat with advanced security testing capabilities and OpenAI validation. |
 | 2025-10-18 | [ai-security](https://github.com/srinipusuluri/ai-security) | [Live page](https://srinipusuluri.github.io/ai-security/) | AI security notes and resources. Placeholder, content coming soon. |
 | 2025-10-10 | [crm_redact_pii_about](https://github.com/srinipusuluri/crm_redact_pii_about) | [Live page](https://srinipusuluri.github.io/crm_redact_pii_about/) | Multimodal Detection App - Intelligent Video Surveillance & Privacy Protection |
 
