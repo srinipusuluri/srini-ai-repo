@@ -15,7 +15,7 @@ An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce
   - [Quantum (6)](#quantum-6)
   - [Python (15)](#python-15)
   - [TypeScript (7)](#typescript-7)
-  - [LLM & Generative AI (29)](#llm--generative-ai-29)
+  - [LLM & Generative AI (28)](#llm--generative-ai-28)
   - [AI Agents (21)](#ai-agents-21)
   - [RAG (9)](#rag-9)
   - [MCP (4)](#mcp-4)
@@ -29,7 +29,7 @@ An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce
   - [Cloud & Data (5)](#cloud--data-5)
   - [AI Security (2)](#ai-security-2)
   - [AI Apps & Demos (13)](#ai-apps--demos-13)
-  - [Other (1)](#other-1)
+  - [Other (2)](#other-2)
 
 ## Recent repositories (last 3 months)
 
@@ -180,7 +180,7 @@ Grouped by topic, newest first in each group.
 | 2026-12-01 | [Tslearn](https://github.com/srinipusuluri/Tslearn) | [Live page](https://srinipusuluri.github.io/Tslearn/) | Tslearn: A hands-on, single-page TypeScript learning resource. |
 | 2026-11-29 | [typescript2027](https://github.com/srinipusuluri/typescript2027) | [Live page](https://srinipusuluri.github.io/typescript2027/) | TypeScript 2027: A friendly single-page TypeScript course with 11 modules, 53 lessons and 36 quiz questions, every example type-checked and run. |
 
-### LLM & Generative AI (29)
+### LLM & Generative AI (28)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
@@ -192,7 +192,6 @@ Grouped by topic, newest first in each group.
 | 2026-12-08 | [llm_gateway_architect_portal](https://github.com/srinipusuluri/llm_gateway_architect_portal) | [Live page](https://srinipusuluri.github.io/llm_gateway_architect_portal/) | LLM Gateway Architect: An interactive portal on LLM gateway architecture, capabilities, routing, governance, observability and a hands-on roadmap. |
 | 2026-12-08 | [ai-ml-llm-projects-basics](https://github.com/srinipusuluri/ai-ml-llm-projects-basics) | [Live page](https://srinipusuluri.github.io/ai-ml-llm-projects-basics/) | 25 Beginner AI Projects: The AI Sunday beginner lab, with five small Python projects each in machine learning, neural networks, deep learning, NLP and LLMs. |
 | 2026-12-06 | [llm_playground](https://github.com/srinipusuluri/llm_playground) | [Live page](https://srinipusuluri.github.io/llm_playground/) | LLM Playground (LLM Visualizer): An interactive visualization of a real tiny Transformer: tokens, embeddings, attention, next-word prediction and sampling. |
-| 2026-11-29 | [OpenMed2027](https://github.com/srinipusuluri/OpenMed2027) | [Live page](https://srinipusuluri.github.io/OpenMed2027/) | OpenMed Academy: An interactive, self-directed medical learning map with open educational resources, MBBS curriculum orientation, and PG NEET and USMLE study hubs. |
 | 2026-11-28 | [llmgateway2027](https://github.com/srinipusuluri/llmgateway2027) | [Live page](https://srinipusuluri.github.io/llmgateway2027/) | LLM Gateways 2027: The LLM gateway topic of the AI Field Guide 2027. |
 | 2026-11-28 | [langchain2027](https://github.com/srinipusuluri/langchain2027) | [Live page](https://srinipusuluri.github.io/langchain2027/) | LangChain & LangGraph 2027: The LangChain and LangGraph topic of the AI Field Guide 2027. |
 | 2026-11-28 | [llm2027](https://github.com/srinipusuluri/llm2027) | [Live page](https://srinipusuluri.github.io/llm2027/) | LLMs 2027: Everything about large language models, a topic of the AI Field Guide 2027. |
@@ -477,10 +476,11 @@ Grouped by topic, newest first in each group.
 | 2025-09-29 | [github_search](https://github.com/srinipusuluri/github_search) | [Live page](https://srinipusuluri.github.io/github_search/) | GitHub Search Bot: A web application built with NiceGUI to search and display GitHub repositories using the GitHub API. |
 | 2025-09-28 | [arxiv-search](https://github.com/srinipusuluri/arxiv-search) | [Live page](https://srinipusuluri.github.io/arxiv-search/) | 🔎 ArXiv Research Bot: A simple AI-powered search engine for ArXiv papers, built with NiceGUI. I developed this project with the help of Cline AI Agent inside VS Code, which acted like a coding pair programmer. |
 
-### Other (1)
+### Other (2)
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-11-29 | [OpenMed2027](https://github.com/srinipusuluri/OpenMed2027) | [Live page](https://srinipusuluri.github.io/OpenMed2027/) | OpenMed Academy: An interactive, self-directed medical learning map with open educational resources, MBBS curriculum orientation, and PG NEET and USMLE study hubs. |
 | 2026-05-26 | [Learn_telugu_30_days](https://github.com/srinipusuluri/Learn_telugu_30_days) | [Live page](https://srinipusuluri.github.io/Learn_telugu_30_days/) | Telugu Learning Portal — Learn Telugu in 30 Days! 🌟: A fun, interactive web app for English-speaking kids (ages 5–10) to learn Telugu letters, words, and sentences through a structured 30-day plan with quizzes. |
 
 ---
