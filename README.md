@@ -4,9 +4,9 @@
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
 
-- **249** public repositories
-- **232** with a live GitHub Pages site
-- Last updated: 2026-12-22
+- **256** public repositories
+- **236** with a live GitHub Pages site
+- Last updated: 2026-12-23
 
 ## Contents
 
@@ -15,10 +15,17 @@ An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce
 
 ## Recent repositories (last 3 months)
 
-Created since 2026-09-22, newest first.
+Created since 2026-09-23, newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-22 | [aiworld_llm_gateway](https://github.com/srinipusuluri/aiworld_llm_gateway) | — | LLM Gateway: One OpenAI-compatible endpoint in front of many LLM providers, with authentication, guardrails, routing and fallback, caching, quotas, cost analytics, evals and an admin console, plus 70 runnable use cases. |
+| 2026-12-22 | [llm_course_interactive](https://github.com/srinipusuluri/llm_course_interactive) | [Live page](https://srinipusuluri.github.io/llm_course_interactive/) | MLPath: ML, Deep Learning & LLMs, Zero to Practice: A 61-lesson course portal on machine learning, deep learning, LLMs, LangChain/LangGraph/LangSmith and Claude Code, with in-browser Python labs. |
+| 2026-12-22 | [rag_course_interactive](https://github.com/srinipusuluri/rag_course_interactive) | [Live page](https://srinipusuluri.github.io/rag_course_interactive/) | RAGPath: RAG, The Complete 20-Chapter Field Guide: An interactive course portal with lab and demo code for every chapter and in-browser Python labs. |
+| 2026-12-22 | [typescript_course_interactive](https://github.com/srinipusuluri/typescript_course_interactive) | — | TSPath: TypeScript Zero to Practice: An interactive course portal with lessons and TypeScript lab code for each lecture. |
+| 2026-12-22 | [python_course_interactive](https://github.com/srinipusuluri/python_course_interactive) | [Live page](https://srinipusuluri.github.io/python_course_interactive/) | PyPath, the full Python series: Three courses (Basics, Advanced, AI Projects) with 203 lectures, 600 lab exercises and an interactive course portal. |
+| 2026-12-22 | [python_course_work](https://github.com/srinipusuluri/python_course_work) | [Live page](https://srinipusuluri.github.io/python_course_work/) | PyPath course workspace: The working copy of the full Python series (Basics, Advanced, AI Projects) that python_course_interactive is built from. |
+| 2026-12-22 | [python_course_repo](https://github.com/srinipusuluri/python_course_repo) | — | Python Course Code: Lab sheets, starter files, solutions and narration scripts for 200 lectures of the three-course Python series. |
 | 2026-12-21 | [quantum_ai_research_learning_hub](https://github.com/srinipusuluri/quantum_ai_research_learning_hub) | [Live page](https://srinipusuluri.github.io/quantum_ai_research_learning_hub/) | Quantum Computing & Quantum AI Research Map: A guided path from mathematics and physics to quantum algorithms, quantum machine learning, hands-on projects and PhD research. |
 | 2026-12-20 | [rag_code_dec20](https://github.com/srinipusuluri/rag_code_dec20) | [Live page](https://srinipusuluri.github.io/rag_code_dec20/) | Simple RAG for Customer Service: A small, readable retrieval-augmented generation demo in one Python file that answers from an FAQ knowledge base. |
 | 2026-12-20 | [llm_complete_20_chapter_field_guide](https://github.com/srinipusuluri/llm_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/llm_complete_20_chapter_field_guide/) | LLM Engineering Academy: A 20-chapter practical guide to language models, Transformers, training, prompting, RAG, agents, MCP, evaluation and security. |
@@ -114,6 +121,13 @@ Newest first.
 
 | Created | Repository | Public page | Purpose |
 |---|---|---|---|
+| 2026-12-22 | [aiworld_llm_gateway](https://github.com/srinipusuluri/aiworld_llm_gateway) | — | LLM Gateway: One OpenAI-compatible endpoint in front of many LLM providers, with authentication, guardrails, routing and fallback, caching, quotas, cost analytics, evals and an admin console, plus 70 runnable use cases. |
+| 2026-12-22 | [llm_course_interactive](https://github.com/srinipusuluri/llm_course_interactive) | [Live page](https://srinipusuluri.github.io/llm_course_interactive/) | MLPath: ML, Deep Learning & LLMs, Zero to Practice: A 61-lesson course portal on machine learning, deep learning, LLMs, LangChain/LangGraph/LangSmith and Claude Code, with in-browser Python labs. |
+| 2026-12-22 | [rag_course_interactive](https://github.com/srinipusuluri/rag_course_interactive) | [Live page](https://srinipusuluri.github.io/rag_course_interactive/) | RAGPath: RAG, The Complete 20-Chapter Field Guide: An interactive course portal with lab and demo code for every chapter and in-browser Python labs. |
+| 2026-12-22 | [typescript_course_interactive](https://github.com/srinipusuluri/typescript_course_interactive) | — | TSPath: TypeScript Zero to Practice: An interactive course portal with lessons and TypeScript lab code for each lecture. |
+| 2026-12-22 | [python_course_interactive](https://github.com/srinipusuluri/python_course_interactive) | [Live page](https://srinipusuluri.github.io/python_course_interactive/) | PyPath, the full Python series: Three courses (Basics, Advanced, AI Projects) with 203 lectures, 600 lab exercises and an interactive course portal. |
+| 2026-12-22 | [python_course_work](https://github.com/srinipusuluri/python_course_work) | [Live page](https://srinipusuluri.github.io/python_course_work/) | PyPath course workspace: The working copy of the full Python series (Basics, Advanced, AI Projects) that python_course_interactive is built from. |
+| 2026-12-22 | [python_course_repo](https://github.com/srinipusuluri/python_course_repo) | — | Python Course Code: Lab sheets, starter files, solutions and narration scripts for 200 lectures of the three-course Python series. |
 | 2026-12-21 | [quantum_ai_research_learning_hub](https://github.com/srinipusuluri/quantum_ai_research_learning_hub) | [Live page](https://srinipusuluri.github.io/quantum_ai_research_learning_hub/) | Quantum Computing & Quantum AI Research Map: A guided path from mathematics and physics to quantum algorithms, quantum machine learning, hands-on projects and PhD research. |
 | 2026-12-20 | [rag_code_dec20](https://github.com/srinipusuluri/rag_code_dec20) | [Live page](https://srinipusuluri.github.io/rag_code_dec20/) | Simple RAG for Customer Service: A small, readable retrieval-augmented generation demo in one Python file that answers from an FAQ knowledge base. |
 | 2026-12-20 | [llm_complete_20_chapter_field_guide](https://github.com/srinipusuluri/llm_complete_20_chapter_field_guide) | [Live page](https://srinipusuluri.github.io/llm_complete_20_chapter_field_guide/) | LLM Engineering Academy: A 20-chapter practical guide to language models, Transformers, training, prompting, RAG, agents, MCP, evaluation and security. |
