@@ -1,5 +1,7 @@
 # Srini Pusuluri — AI Repositories
 
+▶ [YouTube: AIWorld (English)](https://www.youtube.com/@AIQuantumSimplified) · ▶ [YouTube: AI Prapancham (Telugu)](https://www.youtube.com/@AIPrapanchamInTelugu) · 🎓 [Udemy courses](https://www.udemy.com/user/ai-for-all2)
+
 **🌐 Live site:** https://srinipusuluri.github.io/srini-ai-repo/
 
 An index of my public GitHub repositories on AI, Claude, agents, RAG, Salesforce and enterprise AI architecture, with a link to each repo, its published GitHub Pages site (where one exists) and a one-line purpose.
